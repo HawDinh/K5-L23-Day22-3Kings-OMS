@@ -1,11 +1,16 @@
 image,issue,status,reason,reviewer
-d22_wa09.jpg,MISSING_DARK_CHILD_SEAT,fixed,Vùng S3 rất tối nhưng vẫn thấy ghế trẻ em để trống; đã bổ sung box child_seat seat=S3 occluded=true trong before/oms.xml.,Vũ
+d22_wa09.jpg,MISSING_DARK_CHILD_SEAT,fixed,Vùng S3 rất tối nhưng vẫn thấy ghế trẻ em để trống; đã bổ sung box child_seat seat=S3 trong before/oms.xml và giữ trong after/oms.xml.,Vũ
 d22_wa17.jpg,PRELABEL_WRONG_AGE_CHILD,fixed,Prelabel gán sai người trên child_seat S3 là adult; đã sửa thành age=child và bật can_review=true.,Vũ
-d22_wa17.jpg,BELT_AND_CHILD_SEAT_OCC_CHECK,open,"Em bé ở S3 tạm để belt=unknown (dây đỏ treo cạnh cột trái, không thấy dây chéo vai); child_seat S5 ybr=639 giữ occluded=false từ prelabel. Nhờ reviewer chốt thêm trước bản after.",Vũ
+d22_wa17.jpg,BELT_AND_CHILD_SEAT_OCC_CHECK,fixed,"Theo quyết định GroupReview: chốt belt=not_fastened cho child S3 (áo xanh không dây chéo, dây đỏ treo cột trái), giữ can_review=true và child_seat S5 occluded=false; đã áp dụng và export vào after/oms.xml.",Minh/Codex review; Vũ áp dụng
 d22_wa19.jpg,PRELABEL_FALSE_PERSON_S3,fixed,Prelabel gán nhầm ba lô đỏ ở S3 là person (belt=fastened); đã sửa nhãn thành item seat=S3.,Vũ
-d22_wa08.jpg,R_PENDING_CHILD_REVIEW,open,Đã bật can_review=true cho child ở S3; giữ R_PENDING chờ Minh đối chiếu independent OMS của Văn và chốt bản after.,Vũ
-d22_wa20.jpg,R_PENDING_CHILD_REVIEW,open,Đã bật can_review=true cho child ở S5; chờ Văn đối chiếu independent pose và Minh chốt bản after.,Vũ
-d22_wa11.jpg,INDEPENDENT_OMS_EXPORTED,open,Đã vẽ độc lập từ ảnh trống (S3 adult, S5 adult, không có child_seat); chờ Minh đối chiếu với before của Minh.,Vũ
-d22_wa15.jpg,INDEPENDENT_OMS_EXPORTED,open,Đã vẽ độc lập từ ảnh trống (S3 adult, S5 child + child_seat S5, can_review=true); chờ Minh đối chiếu với before của Văn.,Vũ
-d22_wa13.jpg,INDEPENDENT_POSE_EXPORTED,open,Đã vẽ độc lập pose S3 từ ảnh trống (16 visible, 1 outside, IN_SCOPE); chờ Minh đối chiếu với pose chính của Văn.,Vũ
-d22_wa13.jpg,PEER_REVIEW_WAITING_OMS,open,Vũ được phân công review OMS w13 nhưng đang chờ đủ bản chính của Văn và bản độc lập của Minh để đối chiếu.,Vũ
+d22_wa08.jpg,OMS_BBOX_AND_OCCLUDED_REVIEW,fixed,"Đã sửa biên child S3 (97,248)-(364,562), child_seat S3 (135,209)-(405,640) occ=true, adult S5 (523,91)-(960,640) occ=false trên Task 35 và export vào after/oms.xml.",Minh/Codex review; Vũ áp dụng
+d22_wa07.jpg,OCCLUDED_CLIPPING_POLICY,fixed,"Áp dụng quy ước nhóm không bật occluded chỉ vì chạm mép/tối: chuyển occluded=false cho ghế S3 (wa07, wa09, wa20) và person S5 (wa08, wa09, wa19) trên Task 35 và export after/oms.xml.",Minh/Codex review; Vũ áp dụng
+d22_wa08.jpg,R_PENDING_CHILD_REVIEW,confirmed,Đã rà tuổi/ghế trẻ S3 và giữ can_review=true theo yêu cầu không tắt cờ để giảm R_PENDING; checker báo R_PENDING hợp lệ.,Vũ
+d22_wa17.jpg,R_PENDING_CHILD_REVIEW,confirmed,Đã rà tuổi/ghế trẻ S3 và giữ can_review=true theo yêu cầu không tắt cờ để giảm R_PENDING; checker báo R_PENDING hợp lệ.,Vũ
+d22_wa20.jpg,R_PENDING_CHILD_REVIEW,confirmed,Đã rà tuổi/ghế trẻ S5 và giữ can_review=true theo yêu cầu không tắt cờ để giảm R_PENDING; checker báo R_PENDING hợp lệ.,Vũ
+d22_wa08.jpg,POSE_TARGET_APPLIED,fixed,"Đã cập nhật Pose S3 (11 vis/5 occ/1 out, chỉnh vai/tay/hông/cổ chân) và S5 (10 vis/2 occ/5 out) trên Task 36 theo pose_targets.md và export after/pose.xml.",Minh/Codex review; Vũ áp dụng
+d22_wa20.jpg,POSE_TARGET_APPLIED,fixed,"Đã cập nhật Pose S5 (14 vis/2 occ/1 out; ID12/13 occluded, ID17 visible ở nối chân-giày, ID4 outside) trên Task 36 theo pose_targets.md và export after/pose.xml.",Minh/Codex review; Vũ áp dụng
+d22_wa11.jpg,INDEPENDENT_OMS_EXPORTED,confirmed,"Giữ nguyên bản gán độc lập Task 37 từ ảnh trống (S3 adult, S5 adult); đã dùng cho GroupReview.",Vũ
+d22_wa15.jpg,INDEPENDENT_OMS_EXPORTED,confirmed,"Giữ nguyên bản gán độc lập Task 37 từ ảnh trống (S3 adult, S5 child + child_seat S5, can_review=true); đã dùng cho GroupReview.",Vũ
+d22_wa13.jpg,INDEPENDENT_POSE_EXPORTED,confirmed,"Giữ nguyên bản gán độc lập Task 38 từ ảnh trống (pose S3 IN_SCOPE); đã dùng cho GroupReview.",Vũ
+d22_wa13.jpg,PEER_REVIEW_OMS_W13,confirmed,"Quyết định cặp w13 đã được tích hợp trong GroupReview/paired_review.md (child S3 belt=not_fastened, occ=false; ghế S3 true; item S5 nới 494,310-824,525).",Minh/Codex review; Vũ ghi nhận

@@ -1,25 +1,20 @@
 # Bàn giao Lab22 — Vũ — 2A202603173
 
-Phần cá nhân của Vũ (nhóm 3Kings, ca sáng `class-a`). Các XML đã export từ CVAT local (`CVAT for images 1.1`, tắt `Save images`) và bỏ khối `<meta>`.
+Trạng thái: **READY** — đã áp dụng các quyết định từ `AFTER_INSTRUCTIONS.md` & `review_targets/Vu/` lên Task chính trên CVAT local (`Tasks 35, 36`), rà canvas, lưu và export thật `CVAT for images 1.1` (tắt `Save images`), bỏ `<meta>`. Các bản `before/` và `independent/` giữ nguyên.
 
-## Nội dung đã đóng băng (`before/` và `independent/`)
+## Nội dung bàn giao
 
-- `before/oms.xml`: 7 ảnh (`d22_wa07.jpg`, `d22_wa08.jpg`, `d22_wa09.jpg`, `d22_wa10.jpg`, `d22_wa17.jpg`, `d22_wa19.jpg`, `d22_wa20.jpg`), tổng 16 box (`7 child_seat`, `6 person`, `3 item`).
-- `before/pose.xml`: 3 ảnh (`d22_wa08.jpg`, `d22_wa09.jpg`, `d22_wa20.jpg`), 4 skeleton 17 điểm (`IN_SCOPE`, khớp `seat` với OMS).
-- `independent/oms.xml`: 2 ảnh (`d22_wa11.jpg`, `d22_wa15.jpg`), tổng 5 box, vẽ từ ảnh trống không nhập prelabel.
-- `independent/pose.xml`: 1 ảnh (`d22_wa13.jpg`), 1 skeleton 17 điểm (`S3`, `IN_SCOPE`), vẽ từ ảnh trống.
-- `qc_local.csv`: tự kiểm đủ 8 câu QC trên phần việc của Vũ.
-- `qc_evidence_5_7.md`: tổng hợp bằng chứng câu QC 5–7 (Belt, Item, Box/Occluded) trên phần Vũ phụ trách.
-- `review_log.csv`: ghi các lỗi prelabel đã xử lý và các ca chờ review chéo.
+- `before/oms.xml`, `before/pose.xml`: lượt chính đóng băng trước review (7 ảnh OMS / 16 box; 3 ảnh Pose / 4 skeleton).
+- `independent/oms.xml`, `independent/pose.xml`: lượt gán độc lập từ ảnh trống (2 ảnh OMS / 5 box; 1 ảnh Pose / 1 skeleton), giữ nguyên không sửa.
+- `after/oms.xml`, `after/pose.xml`: bản xuất thật từ CVAT sau sửa theo review (7 ảnh OMS / 16 box; 3 ảnh Pose / 4 skeleton `IN_SCOPE`).
+- `export_manifest.json`, `final_after_change_proof.json`: lưu task/job ID, thời gian, SHA-256 của ZIP thô và XML sạch.
+- `qc_local.csv`: đủ 8 câu QC đã cập nhật theo bản `after/`.
+- `qc_evidence_5_7.md`: bằng chứng câu QC 5–7 (Belt, Item, Box/Occluded) cho phần Vũ và bản `after/`.
+- `review_log.csv`: log xử lý prelabel, kết quả áp dụng review và kiểm tra `after/`.
 
-## Kết quả tự kiểm cục bộ (`oms_lab`)
+## Kết quả tự kiểm `oms_lab` (sau `after/`)
 
-- `before/`: `0 ERROR`, `3 REVIEW` (`R_PENDING` do 3 box trẻ `wa08`, `wa17`, `wa20` bật `can_review=true`).
-- `independent/`: `0 ERROR`, `1 REVIEW` (`R_PENDING` do box trẻ `wa15` bật `can_review=true`).
-
-## Trạng thái chờ phối hợp
-
-- `after/` chưa có XML vì đang chờ review chéo từ Minh (`OMS w08`, `OMS w15`, `Pose w20` / tổng hợp) và Văn (`OMS w17`, `Pose w08`).
-- Vũ chờ nhận đủ 2 bản `OMS w13` (chính của Văn + độc lập của Minh) để thực hiện review và chốt `w13`.
+- `handoff/Vu/after`: `7` ảnh khác nhau (`7` OMS, `3` Pose), `16` box, `4` skeleton, **`0 ERROR`**, `3 REVIEW` (`R_PENDING` do giữ `can_review=true` cho 3 trẻ ở `wa08`, `wa17`, `wa20`).
+- `handoff/Vu/independent`: `3` ảnh, `5` box, `1` skeleton, **`0 ERROR`**, `1 REVIEW` (`R_PENDING` ở `wa15`).
 
 [Báo cáo cá nhân](../../report/team/2A202603173_Vu.md)

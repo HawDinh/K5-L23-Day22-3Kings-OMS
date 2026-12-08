@@ -1,0 +1,38 @@
+{
+  "updated_local": "2026-12-08T20:27:07.459010+07:00",
+  "proof": [
+    {
+      "kind": "oms",
+      "task": 35,
+      "job": 33,
+      "changes_applied": [
+        "d22_wa07.jpg child_seat S3 occluded: true -> false",
+        "d22_wa08.jpg person S3 bbox -> (97,248)-(364,562); child_seat S3 bbox -> (135,209)-(405,640) occ=true; person S5 bbox -> (523,91)-(960,640) occ=false",
+        "d22_wa09.jpg child_seat S3 & person S5 occluded: true -> false",
+        "d22_wa17.jpg person S3 belt: unknown -> not_fastened; can_review=true kept",
+        "d22_wa19.jpg person S5 occluded: true -> false",
+        "d22_wa20.jpg child_seat S3 occluded: true -> false; child_seat S5 occ=true kept"
+      ],
+      "actual_export_matches_target": true,
+      "archive_name": "Lab22_Vu_task35_OMS_after_review_20261208.zip",
+      "raw_zip_sha256": "e87b732b8eba0a67561e6ddcae821e803c271d593f3dfebeae6b628fbea9dd02",
+      "clean_xml_sha256": "1afad9ba300d1963573dc07eefdedb5655235ab51a29827e7cf523eddb78bb3a"
+    },
+    {
+      "kind": "pose",
+      "task": 36,
+      "job": 34,
+      "changes_applied": [
+        "d22_wa08.jpg S3: 13 keypoints updated per pose_targets.md (11 visible, 5 occluded, 1 outside)",
+        "d22_wa08.jpg S5: 13 keypoints updated per pose_targets.md (10 visible, 2 occluded, 5 outside)",
+        "d22_wa09.jpg S5: unchanged (6 visible, 1 occluded, 10 outside)",
+        "d22_wa20.jpg S5: 16 keypoints updated per pose_targets.md (14 visible, 2 occluded, 1 outside)"
+      ],
+      "actual_export_matches_target": true,
+      "archive_name": "Lab22_Vu_task36_Pose_after_review_20261208.zip",
+      "raw_zip_sha256": "2e24f7bc6afc9cce71a3e7be05f33ded7c39e76341807ecf5a0574297f3b3dac",
+      "clean_xml_sha256": "bca25bb8d587df4f2bcf3ea85d161d95f113526506c97f9a87f329e3da5a9c43"
+    }
+  ],
+  "independent_and_before": "unchanged"
+}

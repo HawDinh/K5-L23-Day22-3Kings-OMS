@@ -1,0 +1,75 @@
+{
+  "member": "Vu",
+  "mssv": "2A202603173",
+  "updated_local_date": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "export_date_local": "2026-12-08T20:27:07.459010+07:00",
+  "format": "CVAT for images 1.1",
+  "save_images": false,
+  "exports": [
+    {
+      "stage": "after",
+      "kind": "oms",
+      "path": "handoff/Vu/after/oms.xml",
+      "sha256": "1afad9ba300d1963573dc07eefdedb5655235ab51a29827e7cf523eddb78bb3a",
+      "metadata_removed": true,
+      "task": 35,
+      "job": 33,
+      "source": "Actual CVAT task export after applying GroupReview targets on local task 35, saving and exporting via CVAT",
+      "original_archive_name": "Lab22_Vu_task35_OMS_after_review_20261208.zip",
+      "raw_zip_sha256": "e87b732b8eba0a67561e6ddcae821e803c271d593f3dfebeae6b628fbea9dd02"
+    },
+    {
+      "stage": "after",
+      "kind": "pose",
+      "path": "handoff/Vu/after/pose.xml",
+      "sha256": "bca25bb8d587df4f2bcf3ea85d161d95f113526506c97f9a87f329e3da5a9c43",
+      "metadata_removed": true,
+      "task": 36,
+      "job": 34,
+      "source": "Actual CVAT task export after applying GroupReview targets on local task 36, saving and exporting via CVAT",
+      "original_archive_name": "Lab22_Vu_task36_Pose_after_review_20261208.zip",
+      "raw_zip_sha256": "2e24f7bc6afc9cce71a3e7be05f33ded7c39e76341807ecf5a0574297f3b3dac"
+    },
+    {
+      "stage": "before",
+      "kind": "oms",
+      "path": "handoff/Vu/before/oms.xml",
+      "sha256": "0d8060f2f94cc3fe791dd49987f13b2eaff24e05cca786d4b483d0ad73ca0ebb",
+      "metadata_removed": true,
+      "task": 35,
+      "job": 33,
+      "source": "Frozen CVAT task 35 export before GroupReview"
+    },
+    {
+      "stage": "before",
+      "kind": "pose",
+      "path": "handoff/Vu/before/pose.xml",
+      "sha256": "8e90b65fa5bb8f30ce6ce5ea0f5d8d5b17ae632c258d8e518276deddab41d6e1",
+      "metadata_removed": true,
+      "task": 36,
+      "job": 34,
+      "source": "Frozen CVAT task 36 export before GroupReview"
+    },
+    {
+      "stage": "independent",
+      "kind": "oms",
+      "path": "handoff/Vu/independent/oms.xml",
+      "sha256": "568eb27889daa90b95f13ab972c2a0a93eb79431ce16274f891608670bf0b4fc",
+      "metadata_removed": true,
+      "task": 37,
+      "job": 35,
+      "source": "Frozen CVAT task 37 independent export from empty images"
+    },
+    {
+      "stage": "independent",
+      "kind": "pose",
+      "path": "handoff/Vu/independent/pose.xml",
+      "sha256": "f21599e69d17bc55af5a2305e24f63fda8233598f685b69b19006354fdbccf13",
+      "metadata_removed": true,
+      "task": 38,
+      "job": 36,
+      "source": "Frozen CVAT task 38 independent export from empty image"
+    }
+  ]
+}
