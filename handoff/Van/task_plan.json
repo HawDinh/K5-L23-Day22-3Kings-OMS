@@ -1,0 +1,59 @@
+[
+  {
+    "name": "L2-Day22-3Kings-Van-Primary-OMS",
+    "images": [
+      "d22_wa04.jpg",
+      "d22_wa05.jpg",
+      "d22_wa06.jpg",
+      "d22_wa13.jpg",
+      "d22_wa15.jpg",
+      "d22_wa16.jpg",
+      "d22_wa18.jpg"
+    ],
+    "labels": "labels/cvat_oms_labels.json",
+    "initial_annotations": "primary/oms/prelabels_oms.xml",
+    "task_id": 2819102,
+    "status": "online",
+    "job_id": 4804998,
+    "export_path": "before/oms.xml"
+  },
+  {
+    "name": "L2-Day22-3Kings-Van-Primary-Pose",
+    "images": [
+      "d22_wa04.jpg",
+      "d22_wa05.jpg",
+      "d22_wa13.jpg"
+    ],
+    "labels": "labels/cvat_pose_labels.json",
+    "initial_annotations": null,
+    "task_id": 2819106,
+    "status": "online",
+    "job_id": 4805003,
+    "export_path": "before/pose.xml"
+  },
+  {
+    "name": "L2-Day22-3Kings-Van-Independent-OMS",
+    "images": [
+      "d22_wa08.jpg"
+    ],
+    "labels": "labels/cvat_oms_labels.json",
+    "initial_annotations": null,
+    "task_id": 2819098,
+    "status": "deleted_after_verified_backup",
+    "job_id": 4804994,
+    "export_path": "independent/oms.xml",
+    "backup": "cvat_archives/Van_Independent_OMS_backup.zip"
+  },
+  {
+    "name": "L2-Day22-3Kings-Van-Independent-Pose",
+    "images": [
+      "d22_wa20.jpg"
+    ],
+    "labels": "labels/cvat_pose_labels.json",
+    "initial_annotations": null,
+    "task_id": 2819150,
+    "status": "online",
+    "job_id": 4805044,
+    "export_path": "independent/pose.xml"
+  }
+]

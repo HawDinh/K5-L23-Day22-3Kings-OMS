@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="d22_wa20.jpg" width="960" height="640">
+    <skeleton label="person" source="manual" z_order="0">
+      <points label="1" source="manual" outside="0" occluded="0" points="712.53,295.90">
+      </points>
+      <points label="2" source="manual" outside="0" occluded="0" points="723.60,281.03">
+      </points>
+      <points label="3" source="manual" outside="0" occluded="0" points="700.55,281.03">
+      </points>
+      <points label="4" source="manual" outside="1" occluded="0" points="742.90,282.73">
+      </points>
+      <points label="5" source="manual" outside="0" occluded="0" points="662.22,284.54">
+      </points>
+      <points label="6" source="manual" outside="0" occluded="0" points="722.08,320.89">
+      </points>
+      <points label="7" source="manual" outside="0" occluded="0" points="626.83,325.42">
+      </points>
+      <points label="8" source="manual" outside="0" occluded="0" points="739.56,382.57">
+      </points>
+      <points label="9" source="manual" outside="0" occluded="0" points="630.20,394.35">
+      </points>
+      <points label="10" source="manual" outside="0" occluded="0" points="746.97,419.34">
+      </points>
+      <points label="11" source="manual" outside="0" occluded="0" points="670.83,434.75">
+      </points>
+      <points label="12" source="manual" outside="0" occluded="1" points="716.44,405.32">
+      </points>
+      <points label="13" source="manual" outside="0" occluded="1" points="653.31,412.57">
+      </points>
+      <points label="14" source="manual" outside="0" occluded="0" points="775.47,457.88">
+      </points>
+      <points label="15" source="manual" outside="0" occluded="0" points="678.60,470.57">
+      </points>
+      <points label="16" source="manual" outside="0" occluded="0" points="818.17,514.91">
+      </points>
+      <points label="17" source="manual" outside="0" occluded="0" points="684.85,515.81">
+      </points>
+      <attribute name="seat">S5</attribute>
+    </skeleton>
+  </image>
+</annotations>

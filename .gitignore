@@ -13,3 +13,6 @@ work/
 reports/
 *.zip
 .DS_Store
+
+# Private Lab22 packet: images, prelabels, CVAT backups and local evidence
+/Van_2A202603058/

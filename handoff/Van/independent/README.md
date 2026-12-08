@@ -1,0 +1,1 @@
+Đã có oms.xml (w08) và pose.xml (w20), export thật từ hai task riêng. Cả hai lượt được vẽ trực tiếp từ canvas trống, không nhập prelabel và không xem nhãn chính của người khác. Task OMS 2819098 đã xóa sau khi kiểm backup đầy đủ, theo yêu cầu dùng lần lượt ba chỗ task; khôi phục qua Create from backup bằng ZIP trong cvat_archives/.

@@ -1,0 +1,50 @@
+{
+  "peer_reviews_to_perform": [
+    {
+      "image": "d22_wa11.jpg",
+      "type": "oms",
+      "primary_author": "Minh",
+      "independent_author": "Vu",
+      "also_need_original_image": true
+    },
+    {
+      "image": "d22_wa17.jpg",
+      "type": "oms",
+      "primary_author": "Vu",
+      "independent_author": "Minh",
+      "also_need_original_image": true
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "type": "pose",
+      "primary_author": "Vu",
+      "independent_author": "Minh",
+      "also_need_original_image": false
+    }
+  ],
+  "review_decisions_for_van_before_after": [
+    {
+      "image": "d22_wa13.jpg",
+      "type": "oms",
+      "reviewer": "Vu"
+    },
+    {
+      "image": "d22_wa15.jpg",
+      "type": "oms",
+      "reviewer": "Minh"
+    },
+    {
+      "image": "d22_wa13.jpg",
+      "type": "pose",
+      "reviewer": "Minh"
+    }
+  ],
+  "scope_case_to_resolve": "d22_wa05.jpg",
+  "available": [
+    "before/oms.xml",
+    "before/pose.xml",
+    "independent/oms.xml",
+    "independent/pose.xml"
+  ],
+  "after_status": "not_created_pending_actual_peer_review"
+}
