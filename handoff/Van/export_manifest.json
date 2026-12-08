@@ -1,0 +1,86 @@
+[
+  {
+    "path": "before/oms.xml",
+    "task_id": 2819102,
+    "job_id": 4804998,
+    "task_url": "https://app.cvat.ai/tasks/2819102",
+    "status": "online",
+    "export_format": "CVAT for images 1.1",
+    "save_images": false,
+    "export_time_utc": "2026-12-08 04:52:58.107407+00:00",
+    "archive": "cvat_archives/Van_Primary_OMS_before.zip",
+    "archive_sha256": "a6acbccdf9d330d4bf24feee657ea13a5f3e8b4593ef5bdd433d76a91df9eb24",
+    "xml_sha256": "26ec7ab0aba75162b9bc4151db035fd01db4b7a8485849adaf6af57819e51ebb",
+    "images": [
+      "d22_wa04.jpg",
+      "d22_wa05.jpg",
+      "d22_wa06.jpg",
+      "d22_wa13.jpg",
+      "d22_wa15.jpg",
+      "d22_wa16.jpg",
+      "d22_wa18.jpg"
+    ],
+    "n_boxes": 16,
+    "n_skeletons": 0,
+    "metadata_removed": true
+  },
+  {
+    "path": "before/pose.xml",
+    "task_id": 2819106,
+    "job_id": 4805003,
+    "task_url": "https://app.cvat.ai/tasks/2819106",
+    "status": "online",
+    "export_format": "CVAT for images 1.1",
+    "save_images": false,
+    "export_time_utc": "2026-12-08 04:52:43.503075+00:00",
+    "archive": "cvat_archives/Van_Primary_Pose_before.zip",
+    "archive_sha256": "4b758ae69633d081dbb230052acf4c675105ea3ce09a3a36a86627863dff5a69",
+    "xml_sha256": "c2c4ab2032d6f73d4c4dab01c94ec7c7e3d4a70203c6e48bcb462af0934c6648",
+    "images": [
+      "d22_wa04.jpg",
+      "d22_wa05.jpg",
+      "d22_wa13.jpg"
+    ],
+    "n_boxes": 0,
+    "n_skeletons": 2,
+    "metadata_removed": true
+  },
+  {
+    "path": "independent/oms.xml",
+    "task_id": 2819098,
+    "job_id": 4804994,
+    "task_url": "https://app.cvat.ai/tasks/2819098",
+    "status": "deleted_after_verified_backup",
+    "export_format": "CVAT for images 1.1",
+    "save_images": false,
+    "export_time_utc": "2026-12-08 04:53:08.968220+00:00",
+    "archive": "cvat_archives/Van_Independent_OMS.zip",
+    "archive_sha256": "152d551c62a7251dbc7905687aae0f15db31d9a14932f72320a38601f080cf69",
+    "xml_sha256": "1319d7a490426ecb59829c61dc643d6c9668194e448e16e19d11014a8f6cd727",
+    "images": [
+      "d22_wa08.jpg"
+    ],
+    "n_boxes": 3,
+    "n_skeletons": 0,
+    "metadata_removed": true
+  },
+  {
+    "path": "independent/pose.xml",
+    "task_id": 2819150,
+    "job_id": 4805044,
+    "task_url": "https://app.cvat.ai/tasks/2819150",
+    "status": "online",
+    "export_format": "CVAT for images 1.1",
+    "save_images": false,
+    "export_time_utc": "2026-12-08 04:56:55.795668+00:00",
+    "archive": "cvat_archives/Van_Independent_Pose.zip",
+    "archive_sha256": "a5ffa453a90a3b533d9042095d40a0b9bfeedd4efe1697a56f7746fb6935c1fd",
+    "xml_sha256": "c97263af8f6b406a6f75d322976c858b4b8a5fb7508a27ae5eddd6ebad5e738d",
+    "images": [
+      "d22_wa20.jpg"
+    ],
+    "n_boxes": 0,
+    "n_skeletons": 1,
+    "metadata_removed": true
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "stage": "before_self_audit",
+  "does_not_replace_peer_review": true,
+  "rows": [
+    {
+      "image": "d22_wa04.jpg",
+      "person": 1,
+      "child_seat": 1,
+      "item": 0,
+      "pose_required": true,
+      "skeletons": 1,
+      "pose_scopes": [
+        "IN_SCOPE"
+      ],
+      "person_attributes_complete": true,
+      "child_review_enabled": true,
+      "pending_scope": false
+    },
+    {
+      "image": "d22_wa05.jpg",
+      "person": 1,
+      "child_seat": 1,
+      "item": 0,
+      "pose_required": true,
+      "skeletons": 0,
+      "pose_scopes": [],
+      "person_attributes_complete": true,
+      "child_review_enabled": true,
+      "pending_scope": true
+    },
+    {
+      "image": "d22_wa06.jpg",
+      "person": 0,
+      "child_seat": 1,
+      "item": 0,
+      "pose_required": false,
+      "skeletons": 0,
+      "pose_scopes": [],
+      "person_attributes_complete": true,
+      "child_review_enabled": true,
+      "pending_scope": false
+    },
+    {
+      "image": "d22_wa13.jpg",
+      "person": 1,
+      "child_seat": 1,
+      "item": 1,
+      "pose_required": true,
+      "skeletons": 1,
+      "pose_scopes": [
+        "IN_SCOPE"
+      ],
+      "person_attributes_complete": true,
+      "child_review_enabled": true,
+      "pending_scope": false
+    },
+    {
+      "image": "d22_wa15.jpg",
+      "person": 2,
+      "child_seat": 1,
+      "item": 0,
+      "pose_required": false,
+      "skeletons": 0,
+      "pose_scopes": [],
+      "person_attributes_complete": true,
+      "child_review_enabled": true,
+      "pending_scope": false
+    },
+    {
+      "image": "d22_wa16.jpg",
+      "person": 0,
+      "child_seat": 2,
+      "item": 0,
+      "pose_required": false,
+      "skeletons": 0,
+      "pose_scopes": [],
+      "person_attributes_complete": true,
+      "child_review_enabled": true,
+      "pending_scope": false
+    },
+    {
+      "image": "d22_wa18.jpg",
+      "person": 1,
+      "child_seat": 2,
+      "item": 0,
+      "pose_required": false,
+      "skeletons": 0,
+      "pose_scopes": [],
+      "person_attributes_complete": true,
+      "child_review_enabled": true,
+      "pending_scope": false
+    }
+  ],
+  "summary": {
+    "images": 7,
+    "persons": 6,
+    "child_seats": 9,
+    "items": 1,
+    "skeletons": 2
+  },
+  "pending": "w05 pose scope; paired peer review and reviewer decisions before after export"
+}

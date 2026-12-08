@@ -1,0 +1,12 @@
+image,issue,status,reason,reviewer
+d22_wa04.jpg,POSE_COORDINATES / OMS_OCCLUSION,open,Đã bật occluded cho person S3 trên CVAT vì tai phải ảnh bị cánh ghế che. Hông pose occluded; cần reviewer chốt tọa độ visible ±5 px. Export before đã lưu.,Văn xác nhận
+d22_wa05.jpg,POSE_SCOPE_UNRESOLVED / BELT_UNKNOWN / BOX_BOUNDARY,open,"Trẻ nằm ngược trên ghế S3; ảnh rất tối. Bản gamma chỉ hỗ trợ quan sát; chưa có đủ căn cứ cho mốc đầu và >=6 khớp visible. Giữ box person, chưa vẽ skeleton; không tự chốt OUT_OF_SCOPE. Belt unknown. Đã tự kiểm thêm crop (0,350)–(400,640) với gamma 1/0.5/0.3; vẫn không đủ căn cứ đặt mốc đầu và xác nhận >=6 điểm visible. Bằng chứng: evidence/w05_scope_detail.jpg. Giữ nguyên before, chờ chốt.",Văn xác nhận
+d22_wa13.jpg,PRELABEL_MISSING_CHILD / POSE_PROFILE,open,Prelabel chỉ có item và child_seat. Nháp bổ sung person child S3 can_review=true; mắt/tai phía không suy được đặt outside. Cần người kiểm chốt tọa độ và scope.,Văn xác nhận
+d22_wa15.jpg,PRELABEL_AGE_AND_MISSING_CHILD_SEAT,open,"Person S5 nhỏ đang ngồi ghế trẻ: nháp đổi adult thành child, bật can_review và bổ sung child_seat S5. S3 adult; không thấy dây chéo vai–hông.",Văn xác nhận
+d22_wa16.jpg,PRELABEL_FALSE_PERSON / MISSING_EMPTY_CHILD_SEAT,open,"Vùng S3 là ghế sơ sinh có quai, chưa thấy đầu/tay/chân người. Nháp bỏ person fastened và thêm child_seat S3; giữ ghế S5 trống. Cần kiểm ảnh tối.",Văn xác nhận
+d22_wa18.jpg,PRELABEL_MISSING_CHILD,open,"Nháp thêm person child S3 nằm quay ngược, can_review=true; giữ ghế S3 và ghế S5 trống. Cần chốt biên box và dây.",Văn xác nhận
+d22_wa08.jpg,INDEPENDENT_OMS_AWAITING_PAIRED_EXPORT,open,"Đã vẽ trực tiếp từ canvas trống và export độc lập w08: child S3, child_seat S3, adult S5. Không xem nhãn chính của Vũ; chờ bản chính đóng băng để Minh review. Task đã sao lưu đầy đủ rồi xóa theo yêu cầu đổi chỗ.",Văn xác nhận
+d22_wa20.jpg,INDEPENDENT_POSE_AWAITING_PAIRED_EXPORT,open,"Đã vẽ trực tiếp từ canvas trống và export độc lập w20: skeleton person S5 đủ ID 1–17; ID4 outside, ID12/13 occluded. Không xem nhãn chính của Vũ; chờ bản chính đóng băng để Minh review.",Văn xác nhận
+d22_wa11.jpg,PEER_REVIEW_WAITING_OMS,open,Chưa nhận before OMS của Minh và independent OMS của Vũ; chưa đối chiếu/chốt.,Văn xác nhận
+d22_wa17.jpg,PEER_REVIEW_WAITING_OMS,open,Chưa nhận before OMS của Vũ và independent OMS của Minh; chưa đối chiếu/chốt.,Văn xác nhận
+d22_wa08.jpg,PEER_REVIEW_WAITING_POSE,open,Chưa nhận before pose của Vũ và independent pose của Minh; chưa đối chiếu/chốt.,Văn xác nhận

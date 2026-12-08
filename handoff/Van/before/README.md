@@ -1,0 +1,1 @@
+Đã có oms.xml (7 ảnh) và pose.xml (3 ảnh), export thật từ CVAT online, định dạng CVAT for images 1.1, Save images tắt. Đã bỏ meta trên bản bàn giao, giữ nguyên image/shape/thuộc tính. ZIP gốc ở ../cvat_archives/. Giữ snapshot này trước review chéo; không ghi đè. w05 pose chưa chốt scope, xem review log.
