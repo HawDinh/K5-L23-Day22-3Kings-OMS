@@ -82,5 +82,68 @@
     "n_boxes": 0,
     "n_skeletons": 1,
     "metadata_removed": true
+  },
+  {
+    "path": "after/oms.xml",
+    "task_id": 2819102,
+    "job_id": 4804998,
+    "task_url": "https://app.cvat.ai/tasks/2819102",
+    "status": "applied_saved_and_cvat_after_exported",
+    "export_format": "CVAT for images 1.1",
+    "save_images": false,
+    "export_time_utc": "2026-12-08 13:37:44.682296+00:00",
+    "export_time_gmt7": "2026-12-08T20:37:44.682296+07:00",
+    "archive": "cvat_archives/Van_Primary_OMS_after_20261208.zip",
+    "archive_sha256": "f90ca787d94e0b38efc8a01ce21853d72a87b34decdbf216cb2d78d3a2b5f887",
+    "raw_annotations_sha256": "842989e3cb116a1314092e3750508eb20d6c55bb53065f49156a77dca2e968c5",
+    "xml_sha256": "35d67107f2e791b0204055ec8e31e619dc70073a0e7133b583fc904c0164a01e",
+    "images": [
+      "d22_wa04.jpg",
+      "d22_wa05.jpg",
+      "d22_wa06.jpg",
+      "d22_wa13.jpg",
+      "d22_wa15.jpg",
+      "d22_wa16.jpg",
+      "d22_wa18.jpg"
+    ],
+    "n_boxes": 16,
+    "n_skeletons": 0,
+    "metadata_removed": true,
+    "review_target_source": "handoff/GroupReview/review_targets/Van/oms.xml",
+    "review_target_sha256": "5cb85dc630e633c49e7202fe6c3c156a4a8042322901f06075198500755eac7b",
+    "semantic_match_to_review_target": true,
+    "changed_images_from_before": [
+      "d22_wa13.jpg",
+      "d22_wa15.jpg"
+    ]
+  },
+  {
+    "path": "after/pose.xml",
+    "task_id": 2819106,
+    "job_id": 4805003,
+    "task_url": "https://app.cvat.ai/tasks/2819106",
+    "status": "applied_saved_and_cvat_after_exported",
+    "export_format": "CVAT for images 1.1",
+    "save_images": false,
+    "export_time_utc": "2026-12-08 13:37:26.896938+00:00",
+    "export_time_gmt7": "2026-12-08T20:37:26.896938+07:00",
+    "archive": "cvat_archives/Van_Primary_Pose_after_20261208.zip",
+    "archive_sha256": "f8d7549d0ab5223833bdc806012dfde288840f543cf92b65dc35e4fc9ddf6622",
+    "raw_annotations_sha256": "69dff3afce3ddd53620cc25b37579b16b4f3da7f2882064616fb0d890bd3bb8a",
+    "xml_sha256": "fd8c0591b4ca35ebe5867f26d9ad421fb706aa3e95213d33175581f0fdd783e5",
+    "images": [
+      "d22_wa04.jpg",
+      "d22_wa05.jpg",
+      "d22_wa13.jpg"
+    ],
+    "n_boxes": 0,
+    "n_skeletons": 2,
+    "metadata_removed": true,
+    "review_target_source": "handoff/GroupReview/review_targets/Van/pose.xml",
+    "review_target_sha256": "b96b52af5aff0bb54de4c72de1d66bf6f4375559a235950f66302f067792eafa",
+    "semantic_match_to_review_target": true,
+    "changed_images_from_before": [
+      "d22_wa13.jpg"
+    ]
   }
 ]

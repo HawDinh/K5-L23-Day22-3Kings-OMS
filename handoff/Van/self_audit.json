@@ -98,5 +98,22 @@
     "items": 1,
     "skeletons": 2
   },
-  "pending": "w05 pose scope; paired peer review and reviewer decisions before after export"
+  "pending": "w05 pose scope; paired peer review and reviewer decisions before after export",
+  "after_verification": {
+    "summary": {
+      "n_images": 7,
+      "n_boxes": 16,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 5
+    },
+    "w05_scope": "OUT_OF_SCOPE",
+    "w13_pose_states": {
+      "visible": 11,
+      "occluded": 3,
+      "outside": 3,
+      "scope": "IN_SCOPE"
+    },
+    "review_application_proof": "final_after_change_proof.json"
+  }
 }
