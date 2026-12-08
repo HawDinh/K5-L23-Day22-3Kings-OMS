@@ -1,0 +1,90 @@
+[
+  {
+    "rule_id": "R_PENDING",
+    "severity": "REVIEW",
+    "image_uid": "7fceb871ac636a18",
+    "annotation_uids": [
+      "7fceb871ac636a18-b1"
+    ],
+    "description": "can_review is set",
+    "status": "open",
+    "file_name": "d22_wa04.jpg"
+  },
+  {
+    "rule_id": "R_PENDING",
+    "severity": "REVIEW",
+    "image_uid": "ccd364e53932983f",
+    "annotation_uids": [
+      "ccd364e53932983f-b1"
+    ],
+    "description": "can_review is set",
+    "status": "open",
+    "file_name": "d22_wa05.jpg"
+  },
+  {
+    "rule_id": "R_PENDING",
+    "severity": "REVIEW",
+    "image_uid": "2e0451039b057f52",
+    "annotation_uids": [
+      "2e0451039b057f52-b1"
+    ],
+    "description": "can_review is set",
+    "status": "open",
+    "file_name": "d22_wa08.jpg"
+  },
+  {
+    "rule_id": "R_PENDING",
+    "severity": "REVIEW",
+    "image_uid": "a227a59d85cedf62",
+    "annotation_uids": [
+      "a227a59d85cedf62-b1"
+    ],
+    "description": "can_review is set",
+    "status": "open",
+    "file_name": "d22_wa13.jpg"
+  },
+  {
+    "rule_id": "R_PENDING",
+    "severity": "REVIEW",
+    "image_uid": "74ee075b719f8332",
+    "annotation_uids": [
+      "74ee075b719f8332-b2"
+    ],
+    "description": "can_review is set",
+    "status": "open",
+    "file_name": "d22_wa15.jpg"
+  },
+  {
+    "rule_id": "R_PENDING",
+    "severity": "REVIEW",
+    "image_uid": "1de5b86e08166adf",
+    "annotation_uids": [
+      "1de5b86e08166adf-b1"
+    ],
+    "description": "can_review is set",
+    "status": "open",
+    "file_name": "d22_wa17.jpg"
+  },
+  {
+    "rule_id": "R_PENDING",
+    "severity": "REVIEW",
+    "image_uid": "a9386ad6dd959ee4",
+    "annotation_uids": [
+      "a9386ad6dd959ee4-b1"
+    ],
+    "description": "can_review is set",
+    "status": "open",
+    "file_name": "d22_wa18.jpg"
+  },
+  {
+    "rule_id": "R_PENDING",
+    "severity": "REVIEW",
+    "image_uid": "693a2f20979fcd5f",
+    "annotation_uids": [
+      "693a2f20979fcd5f-b1"
+    ],
+    "description": "can_review is set",
+    "status": "open",
+    "file_name": "d22_wa20.jpg"
+  }
+]

@@ -1,0 +1,173 @@
+{
+  "integration_base_commit": "b244cb5c3e227ca84e45be410a56d6aecbf28efd",
+  "hash_convention": "SHA256 of Git LF blob bytes; CRLF checkout is normalized for comparison only",
+  "sources": [
+    {
+      "owner": "Minh",
+      "stage": "before",
+      "kind": "oms",
+      "path": "handoff/Minh/before/oms.xml",
+      "sha256_git_lf": "8851812cd72e761cfb4ba471c3bd030af206bc091b14b8bb3a6c5ab5740028fd"
+    },
+    {
+      "owner": "Minh",
+      "stage": "before",
+      "kind": "pose",
+      "path": "handoff/Minh/before/pose.xml",
+      "sha256_git_lf": "3023f8a51ac91595e1f9dc30789241aa61f9208c7ffbcbdf1f8322c6310a1f2b"
+    },
+    {
+      "owner": "Minh",
+      "stage": "after",
+      "kind": "oms",
+      "path": "handoff/Minh/after/oms.xml",
+      "sha256_git_lf": "f746388b250dfdbcb3d363da085ed69dd221e4f7f3cecdf8f1897fca00a5590f"
+    },
+    {
+      "owner": "Minh",
+      "stage": "after",
+      "kind": "pose",
+      "path": "handoff/Minh/after/pose.xml",
+      "sha256_git_lf": "95d8eb36e0c510618cd0ab135343c374b860018a28d59dac365b7bd6c4bd0df7"
+    },
+    {
+      "owner": "Minh",
+      "stage": "independent",
+      "kind": "oms",
+      "path": "handoff/Minh/independent/oms.xml",
+      "sha256_git_lf": "22ed907512958e00d40d51996f023e9cdffce1e6cffe96e067318a37c3210d18"
+    },
+    {
+      "owner": "Minh",
+      "stage": "independent",
+      "kind": "pose",
+      "path": "handoff/Minh/independent/pose.xml",
+      "sha256_git_lf": "5630e5cea08885d59164405c20396284ee72e4c0fc8ccd7a7f8796937073d475"
+    },
+    {
+      "owner": "Van",
+      "stage": "before",
+      "kind": "oms",
+      "path": "handoff/Van/before/oms.xml",
+      "sha256_git_lf": "26ec7ab0aba75162b9bc4151db035fd01db4b7a8485849adaf6af57819e51ebb"
+    },
+    {
+      "owner": "Van",
+      "stage": "before",
+      "kind": "pose",
+      "path": "handoff/Van/before/pose.xml",
+      "sha256_git_lf": "c2c4ab2032d6f73d4c4dab01c94ec7c7e3d4a70203c6e48bcb462af0934c6648"
+    },
+    {
+      "owner": "Van",
+      "stage": "after",
+      "kind": "oms",
+      "path": "handoff/Van/after/oms.xml",
+      "sha256_git_lf": "35d67107f2e791b0204055ec8e31e619dc70073a0e7133b583fc904c0164a01e"
+    },
+    {
+      "owner": "Van",
+      "stage": "after",
+      "kind": "pose",
+      "path": "handoff/Van/after/pose.xml",
+      "sha256_git_lf": "fd8c0591b4ca35ebe5867f26d9ad421fb706aa3e95213d33175581f0fdd783e5"
+    },
+    {
+      "owner": "Van",
+      "stage": "independent",
+      "kind": "oms",
+      "path": "handoff/Van/independent/oms.xml",
+      "sha256_git_lf": "1319d7a490426ecb59829c61dc643d6c9668194e448e16e19d11014a8f6cd727"
+    },
+    {
+      "owner": "Van",
+      "stage": "independent",
+      "kind": "pose",
+      "path": "handoff/Van/independent/pose.xml",
+      "sha256_git_lf": "c97263af8f6b406a6f75d322976c858b4b8a5fb7508a27ae5eddd6ebad5e738d"
+    },
+    {
+      "owner": "Vu",
+      "stage": "before",
+      "kind": "oms",
+      "path": "handoff/Vu/before/oms.xml",
+      "sha256_git_lf": "0d8060f2f94cc3fe791dd49987f13b2eaff24e05cca786d4b483d0ad73ca0ebb"
+    },
+    {
+      "owner": "Vu",
+      "stage": "before",
+      "kind": "pose",
+      "path": "handoff/Vu/before/pose.xml",
+      "sha256_git_lf": "8e90b65fa5bb8f30ce6ce5ea0f5d8d5b17ae632c258d8e518276deddab41d6e1"
+    },
+    {
+      "owner": "Vu",
+      "stage": "after",
+      "kind": "oms",
+      "path": "handoff/Vu/after/oms.xml",
+      "sha256_git_lf": "1afad9ba300d1963573dc07eefdedb5655235ab51a29827e7cf523eddb78bb3a"
+    },
+    {
+      "owner": "Vu",
+      "stage": "after",
+      "kind": "pose",
+      "path": "handoff/Vu/after/pose.xml",
+      "sha256_git_lf": "bca25bb8d587df4f2bcf3ea85d161d95f113526506c97f9a87f329e3da5a9c43"
+    },
+    {
+      "owner": "Vu",
+      "stage": "independent",
+      "kind": "oms",
+      "path": "handoff/Vu/independent/oms.xml",
+      "sha256_git_lf": "568eb27889daa90b95f13ab972c2a0a93eb79431ce16274f891608670bf0b4fc"
+    },
+    {
+      "owner": "Vu",
+      "stage": "independent",
+      "kind": "pose",
+      "path": "handoff/Vu/independent/pose.xml",
+      "sha256_git_lf": "f21599e69d17bc55af5a2305e24f63fda8233598f685b69b19006354fdbccf13"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "exports/before/oms.xml",
+      "sha256_git_lf": "b20da9bd7cef10862e307cdaca176c5e12bd477fe7ad8eae11097d6619e119e9",
+      "source_paths": [
+        "handoff/Minh/before/oms.xml",
+        "handoff/Van/before/oms.xml",
+        "handoff/Vu/before/oms.xml"
+      ]
+    },
+    {
+      "path": "exports/before/pose.xml",
+      "sha256_git_lf": "37a167642210cace596146f0abdf47a1a626363afd3d435aa32c505fec13332e",
+      "source_paths": [
+        "handoff/Minh/before/pose.xml",
+        "handoff/Van/before/pose.xml",
+        "handoff/Vu/before/pose.xml"
+      ]
+    },
+    {
+      "path": "exports/after/oms.xml",
+      "sha256_git_lf": "dc7f9bbaac252365dd8ffd388d9b58ed905c5514be90ae9264c90879ad376f2a",
+      "source_paths": [
+        "handoff/Minh/after/oms.xml",
+        "handoff/Van/after/oms.xml",
+        "handoff/Vu/after/oms.xml"
+      ]
+    },
+    {
+      "path": "exports/after/pose.xml",
+      "sha256_git_lf": "e8da55282bdfec6a7cf3e047c1f44c8c4d31117b3570ef0e40fd144debd1a019",
+      "source_paths": [
+        "handoff/Minh/after/pose.xml",
+        "handoff/Van/after/pose.xml",
+        "handoff/Vu/after/pose.xml"
+      ]
+    }
+  ],
+  "merge": "Only reassign image id and omit metadata; preserve labels, coordinates, states and attributes",
+  "Minh_before_provenance": "Preserved AI import draft; not a historical pre-review CVAT export. Immutable real CVAT pre-final snapshots are stored separately.",
+  "gold_scoring": "not performed"
+}

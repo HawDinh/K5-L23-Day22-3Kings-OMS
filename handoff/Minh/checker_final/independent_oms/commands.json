@@ -1,0 +1,31 @@
+[
+  {
+    "args": [
+      "normalize",
+      "--input",
+      "handoff/Minh/independent/oms.xml",
+      "--manifest",
+      "work/images.jsonl",
+      "--out",
+      "work/minh_final_20261208/normalized_independent_oms"
+    ],
+    "exit_code": 0,
+    "stdout": "normalized 2 images -> work/minh_final_20261208/normalized_independent_oms\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "check",
+      "--input",
+      "work/minh_final_20261208/normalized_independent_oms",
+      "--out",
+      "handoff/Minh/checker_final/independent_oms",
+      "--config",
+      "config/lab.yaml",
+      "--fail-on-confirmed-errors"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"n_images\": 2, \"n_boxes\": 6, \"n_poses\": 0, \"n_error\": 0, \"n_review\": 2}\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "args": [
+      "normalize",
+      "--input",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\handoff\\Vu\\before\\oms.xml",
+      "--manifest",
+      "work/images.jsonl",
+      "--out",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\work\\group_audit\\Vu_before_oms"
+    ],
+    "returncode": 0,
+    "stdout": "normalized 7 images -> C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\work\\group_audit\\Vu_before_oms\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "check",
+      "--input",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\work\\group_audit\\Vu_before_oms",
+      "--out",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\handoff\\GroupReview\\checker\\Vu_before_oms",
+      "--config",
+      "config/lab.yaml",
+      "--fail-on-confirmed-errors"
+    ],
+    "returncode": 0,
+    "stdout": "{\"n_images\": 7, \"n_boxes\": 16, \"n_poses\": 0, \"n_error\": 0, \"n_review\": 3}\n",
+    "stderr": ""
+  }
+]

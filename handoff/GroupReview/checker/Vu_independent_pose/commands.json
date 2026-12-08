@@ -1,0 +1,31 @@
+[
+  {
+    "args": [
+      "normalize",
+      "--input",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\handoff\\Vu\\independent\\pose.xml",
+      "--manifest",
+      "work/images.jsonl",
+      "--out",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\work\\group_audit\\Vu_independent_pose"
+    ],
+    "returncode": 0,
+    "stdout": "normalized 1 images -> C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\work\\group_audit\\Vu_independent_pose\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "check",
+      "--input",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\work\\group_audit\\Vu_independent_pose",
+      "--out",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\handoff\\GroupReview\\checker\\Vu_independent_pose",
+      "--config",
+      "config/lab.yaml",
+      "--fail-on-confirmed-errors"
+    ],
+    "returncode": 0,
+    "stdout": "{\"n_images\": 1, \"n_boxes\": 0, \"n_poses\": 1, \"n_error\": 0, \"n_review\": 0}\n",
+    "stderr": ""
+  }
+]

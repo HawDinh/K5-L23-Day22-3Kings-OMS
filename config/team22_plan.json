@@ -1,0 +1,5 @@
+{
+  "Minh": {"name": "Minh", "mssv": "2A202603129", "primary": [1, 2, 3, 11, 12, 14], "independent_oms": [13, 17], "independent_pose": [8]},
+  "Van": {"name": "Văn", "mssv": "2A202603058", "primary": [4, 5, 6, 13, 15, 16, 18], "independent_oms": [8], "independent_pose": [20]},
+  "Vu": {"name": "Vũ", "mssv": "2A202603173", "primary": [7, 8, 9, 10, 17, 19, 20], "independent_oms": [11, 15], "independent_pose": [13]}
+}

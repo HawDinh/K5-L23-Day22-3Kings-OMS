@@ -1,0 +1,31 @@
+[
+  {
+    "args": [
+      "normalize",
+      "--input",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\work\\handoff\\Minh\\after\\pose.xml",
+      "--manifest",
+      "work/images.jsonl",
+      "--out",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\work\\group_audit\\Minh_after_pose"
+    ],
+    "returncode": 0,
+    "stdout": "normalized 2 images -> C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\work\\group_audit\\Minh_after_pose\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "check",
+      "--input",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\work\\group_audit\\Minh_after_pose",
+      "--out",
+      "C:\\VinUni\\lab22\\K5-L23-Day22-3Kings-OMS\\handoff\\GroupReview\\checker\\Minh_after_pose",
+      "--config",
+      "config/lab.yaml",
+      "--fail-on-confirmed-errors"
+    ],
+    "returncode": 0,
+    "stdout": "{\"n_images\": 2, \"n_boxes\": 0, \"n_poses\": 3, \"n_error\": 0, \"n_review\": 0}\n",
+    "stderr": ""
+  }
+]

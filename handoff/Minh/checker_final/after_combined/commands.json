@@ -1,0 +1,31 @@
+[
+  {
+    "args": [
+      "normalize",
+      "--input",
+      "handoff/Minh/after",
+      "--manifest",
+      "work/images.jsonl",
+      "--out",
+      "work/minh_final_20261208/normalized_after_combined"
+    ],
+    "exit_code": 0,
+    "stdout": "normalized 6 images -> work/minh_final_20261208/normalized_after_combined\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "check",
+      "--input",
+      "work/minh_final_20261208/normalized_after_combined",
+      "--out",
+      "handoff/Minh/checker_final/after_combined",
+      "--config",
+      "config/lab.yaml",
+      "--fail-on-confirmed-errors"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"n_images\": 6, \"n_boxes\": 9, \"n_poses\": 2, \"n_error\": 0, \"n_review\": 0}\n",
+    "stderr": ""
+  }
+]

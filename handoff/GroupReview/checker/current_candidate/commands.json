@@ -1,0 +1,31 @@
+[
+  {
+    "args": [
+      "normalize",
+      "--input",
+      "handoff/GroupReview/current_candidate",
+      "--manifest",
+      "work/images.jsonl",
+      "--out",
+      "work/minh_final_20261208/normalized_current_candidate"
+    ],
+    "exit_code": 0,
+    "stdout": "normalized 20 images -> work/minh_final_20261208/normalized_current_candidate\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "check",
+      "--input",
+      "work/minh_final_20261208/normalized_current_candidate",
+      "--out",
+      "handoff/GroupReview/checker/current_candidate",
+      "--config",
+      "config/lab.yaml",
+      "--fail-on-confirmed-errors"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"n_images\": 20, \"n_boxes\": 41, \"n_poses\": 8, \"n_error\": 0, \"n_review\": 8}\n",
+    "stderr": ""
+  }
+]

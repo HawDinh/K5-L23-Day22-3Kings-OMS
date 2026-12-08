@@ -1,0 +1,775 @@
+{
+  "date_local": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "status": "8/8 decided and applied; actual after received from Minh, Van and Vu; merged final submission",
+  "authority": "Minh yêu cầu Codex review/chốt; đây là review AI hỗ trợ theo ảnh, không phải chữ ký đồng thuận của Văn/Vũ.",
+  "guideline": "docs/GUIDELINE.md",
+  "scope_rule": ">=6 visible points and >=1 head point (ID1-5) visible OR occluded; head evidence with <6 visible is UNCERTAIN_SCOPE; no reliable head evidence is OUT_OF_SCOPE.",
+  "occlusion_convention": "Quy ước vận hành nhóm sau review: occluded cho khuất bởi vật khác; clipping tại biên ảnh hoặc tối đơn thuần không tự bật cờ. Đây là quy ước nhóm làm rõ chỗ guideline chưa tách truncation; không khai là nguyên văn guideline.",
+  "coordinate_limit": "Các tọa độ là target sửa theo ảnh gốc 960x640, không phải gold. Owner đưa về đúng tâm khớp trên CVAT và kiểm visible ±5 px / occluded ±20 px trước export. Không tự báo PCK hay độ chính xác gold.",
+  "sources": {
+    "Minh": {
+      "oms": {
+        "path": "handoff/Minh/snapshots/pre_final_review/oms.xml",
+        "sha256": "0ace89b16d5c232497f03466f3051cc118ab3fbf3afc52b5f74b7f040f75c952",
+        "sha256_git_lf": "0ace89b16d5c232497f03466f3051cc118ab3fbf3afc52b5f74b7f040f75c952"
+      },
+      "pose": {
+        "path": "handoff/Minh/snapshots/pre_final_review/pose.xml",
+        "sha256": "9e320158464d1dd6f4749321b1e43cc3a5e2d92a00706a2647f76f13ba26fd54",
+        "sha256_git_lf": "9e320158464d1dd6f4749321b1e43cc3a5e2d92a00706a2647f76f13ba26fd54"
+      }
+    },
+    "Van": {
+      "oms": {
+        "path": "handoff/Van/before/oms.xml",
+        "sha256": "398e590aeb4f43368c4a7f6bf5237ff088282072543923a897823fd6f4d56353",
+        "sha256_git_lf": "26ec7ab0aba75162b9bc4151db035fd01db4b7a8485849adaf6af57819e51ebb"
+      },
+      "pose": {
+        "path": "handoff/Van/before/pose.xml",
+        "sha256": "addf98074eaa0841cd064a75c2e5639c9fe7816c032da174fb0806a852cd4f0c",
+        "sha256_git_lf": "c2c4ab2032d6f73d4c4dab01c94ec7c7e3d4a70203c6e48bcb462af0934c6648"
+      }
+    },
+    "Vu": {
+      "oms": {
+        "path": "handoff/Vu/before/oms.xml",
+        "sha256": "f2a46d9b95564bd3bf2a0801be72c2c7ddd96f141d18ef653587c7129d616b88",
+        "sha256_git_lf": "0d8060f2f94cc3fe791dd49987f13b2eaff24e05cca786d4b483d0ad73ca0ebb"
+      },
+      "pose": {
+        "path": "handoff/Vu/before/pose.xml",
+        "sha256": "b314e7dabebe0415a1a42063ed7e397b1abbcf9e9bc2a6921914a7bfe394c42b",
+        "sha256_git_lf": "8e90b65fa5bb8f30ce6ce5ea0f5d8d5b17ae632c258d8e518276deddab41d6e1"
+      }
+    }
+  },
+  "decisions": [
+    {
+      "image": "d22_wa08.jpg",
+      "kind": "oms",
+      "primary_owner": "Vu",
+      "independent_owner": "Van",
+      "status": "APPLIED_AND_ACTUAL_AFTER_RECEIVED",
+      "adjudicator": "Codex, theo yêu cầu Minh; không ký thay Văn/Vũ",
+      "evidence": "Chọn biên bao đủ đầu tóc, khuỷu và giày trẻ; bản Vũ cắt mũi giày trái/đáy giày phải. Ghế bị trẻ che nên occluded=true. Adult không bị vật khác che; clipping không tự bật occluded. Giữ age/belt/can_review theo hai bản đồng thuận.",
+      "changes": [
+        {
+          "label": "person",
+          "seat": "S3",
+          "bbox": [
+            97,
+            248,
+            364,
+            562
+          ],
+          "occluded": false
+        },
+        {
+          "label": "child_seat",
+          "seat": "S3",
+          "bbox": [
+            135,
+            209,
+            405,
+            640
+          ],
+          "occluded": true
+        },
+        {
+          "label": "person",
+          "seat": "S5",
+          "bbox": [
+            523,
+            91,
+            960,
+            640
+          ],
+          "occluded": false
+        }
+      ],
+      "actual_after": "handoff/Vu/after/oms.xml",
+      "integration_verification": "Actual after XML matches approved target by image/seat/ID; not an independent re-check of live CVAT canvas"
+    },
+    {
+      "image": "d22_wa11.jpg",
+      "kind": "oms",
+      "primary_owner": "Minh",
+      "independent_owner": "Vu",
+      "status": "APPLIED_AND_ACTUAL_AFTER_RECEIVED",
+      "adjudicator": "Codex, theo yêu cầu Minh; không ký thay Văn/Vũ",
+      "evidence": "S3 không bị vật khác che, giữ not_fastened. S5 cúi sang phải, phần ngực trước không đủ quan sát nên belt=unknown; không suy not_fastened chỉ từ lưng/áo bên nhìn thấy. Hai người bị mép ảnh cắt, không tự coi là occlusion. Nới y đầu S5 để không cắt tóc.",
+      "changes": [
+        {
+          "label": "person",
+          "seat": "S3",
+          "occluded": false
+        },
+        {
+          "label": "person",
+          "seat": "S5",
+          "bbox": [
+            552,
+            202,
+            960,
+            640
+          ],
+          "occluded": false,
+          "attributes": {
+            "belt": "unknown"
+          }
+        }
+      ],
+      "actual_after": "handoff/Minh/after/oms.xml",
+      "integration_verification": "Actual after XML matches approved target by image/seat/ID; not an independent re-check of live CVAT canvas"
+    },
+    {
+      "image": "d22_wa13.jpg",
+      "kind": "oms",
+      "primary_owner": "Van",
+      "independent_owner": "Minh",
+      "status": "APPLIED_AND_ACTUAL_AFTER_RECEIVED",
+      "adjudicator": "Codex, theo yêu cầu Minh; không ký thay Văn/Vũ",
+      "evidence": "Ngực áo trẻ S3 quan sát được, không có dây chéo nên not_fastened. Item gồm cả phần túi/quai tối bên trái, không chỉ thân túi sáng: lấy xmin=494. Ghế S3 bị trẻ che; giữ biên chính, không đổi class/seat/age.",
+      "changes": [
+        {
+          "label": "person",
+          "seat": "S3",
+          "occluded": false,
+          "attributes": {
+            "belt": "not_fastened"
+          }
+        },
+        {
+          "label": "child_seat",
+          "seat": "S3",
+          "occluded": true
+        },
+        {
+          "label": "item",
+          "seat": "S5",
+          "bbox": [
+            494,
+            310,
+            824,
+            525
+          ],
+          "occluded": false
+        }
+      ],
+      "actual_after": "handoff/Van/after/oms.xml",
+      "integration_verification": "Actual after XML matches approved target by image/seat/ID; not an independent re-check of live CVAT canvas"
+    },
+    {
+      "image": "d22_wa15.jpg",
+      "kind": "oms",
+      "primary_owner": "Van",
+      "independent_owner": "Vu",
+      "status": "APPLIED_AND_ACTUAL_AFTER_RECEIVED",
+      "adjudicator": "Codex, theo yêu cầu Minh; không ký thay Văn/Vũ",
+      "evidence": "Giữ adult S3 occluded=false: clipping không đủ để bật cờ. Trẻ S5 cần bao phần tóc/đầu ở mép trái nên xmin=596; giữ ymin=230 để không cắt đỉnh đầu và xbr/ybr=815/572 để đủ giày. Ghế S5 bị trẻ che nên true. Hai person not_fastened, trẻ can_review=true.",
+      "changes": [
+        {
+          "label": "person",
+          "seat": "S3",
+          "occluded": false
+        },
+        {
+          "label": "person",
+          "seat": "S5",
+          "bbox": [
+            596,
+            230,
+            815,
+            572
+          ],
+          "occluded": false
+        },
+        {
+          "label": "child_seat",
+          "seat": "S5",
+          "occluded": true
+        }
+      ],
+      "actual_after": "handoff/Van/after/oms.xml",
+      "integration_verification": "Actual after XML matches approved target by image/seat/ID; not an independent re-check of live CVAT canvas"
+    },
+    {
+      "image": "d22_wa17.jpg",
+      "kind": "oms",
+      "primary_owner": "Vu",
+      "independent_owner": "Minh",
+      "status": "APPLIED_AND_ACTUAL_AFTER_RECEIVED",
+      "adjudicator": "Codex, theo yêu cầu Minh; không ký thay Văn/Vũ",
+      "evidence": "Áo xanh phía ngực trẻ S3 nhìn được, không thấy dây chéo; chốt not_fastened. Ghế S3 bị trẻ che true; ghế S5 trống false dù chạm đáy ảnh. Giữ box chính, không đổi tuổi/can_review.",
+      "changes": [
+        {
+          "label": "person",
+          "seat": "S3",
+          "occluded": false,
+          "attributes": {
+            "belt": "not_fastened"
+          }
+        },
+        {
+          "label": "child_seat",
+          "seat": "S3",
+          "occluded": true
+        },
+        {
+          "label": "child_seat",
+          "seat": "S5",
+          "occluded": false
+        }
+      ],
+      "actual_after": "handoff/Vu/after/oms.xml",
+      "integration_verification": "Actual after XML matches approved target by image/seat/ID; not an independent re-check of live CVAT canvas"
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "kind": "pose",
+      "primary_owner": "Vu",
+      "independent_owner": "Minh",
+      "status": "APPLIED_AND_ACTUAL_AFTER_RECEIVED",
+      "adjudicator": "Codex, theo yêu cầu Minh; không ký thay Văn/Vũ",
+      "evidence": "S3: mũi/khuất bên mặt không đủ thấy rõ nên ID1/3 occluded; vai trái khuất đầu nên ID7 occluded; hông bị áo/tay che ID12/13 occluded. Cổ chân đặt ở nối cẳng chân-giày, không đặt giữa đế giày. S5: hông suy được nhưng không thấy khớp nên occluded; gối/cổ chân không định vị đáng tin trong khung nên outside. Tọa độ chọn theo ảnh, không trung bình hai bản.",
+      "changes": [
+        {
+          "seat": "S3",
+          "points": [
+            {
+              "id": 1,
+              "x": 267,
+              "y": 334,
+              "state": "occluded"
+            },
+            {
+              "id": 2,
+              "x": 281,
+              "y": 328,
+              "state": "visible"
+            },
+            {
+              "id": 3,
+              "x": 255,
+              "y": 331,
+              "state": "occluded"
+            },
+            {
+              "id": 4,
+              "x": 306,
+              "y": 298,
+              "state": "visible"
+            },
+            {
+              "id": 5,
+              "x": 0,
+              "y": 0,
+              "state": "outside"
+            },
+            {
+              "id": 6,
+              "x": 331,
+              "y": 339,
+              "state": "visible"
+            },
+            {
+              "id": 7,
+              "x": 253,
+              "y": 349,
+              "state": "occluded"
+            },
+            {
+              "id": 8,
+              "x": 356,
+              "y": 380,
+              "state": "visible"
+            },
+            {
+              "id": 9,
+              "x": 240,
+              "y": 382,
+              "state": "visible"
+            },
+            {
+              "id": 10,
+              "x": 296,
+              "y": 405,
+              "state": "visible"
+            },
+            {
+              "id": 11,
+              "x": 242,
+              "y": 347,
+              "state": "visible"
+            },
+            {
+              "id": 12,
+              "x": 309,
+              "y": 427,
+              "state": "occluded"
+            },
+            {
+              "id": 13,
+              "x": 260,
+              "y": 418,
+              "state": "occluded"
+            },
+            {
+              "id": 14,
+              "x": 304,
+              "y": 457,
+              "state": "visible"
+            },
+            {
+              "id": 15,
+              "x": 208,
+              "y": 458,
+              "state": "visible"
+            },
+            {
+              "id": 16,
+              "x": 292,
+              "y": 505,
+              "state": "visible"
+            },
+            {
+              "id": 17,
+              "x": 154,
+              "y": 506,
+              "state": "visible"
+            }
+          ]
+        },
+        {
+          "seat": "S5",
+          "points": [
+            {
+              "id": 1,
+              "x": 780,
+              "y": 245,
+              "state": "visible"
+            },
+            {
+              "id": 2,
+              "x": 803,
+              "y": 218,
+              "state": "visible"
+            },
+            {
+              "id": 3,
+              "x": 758,
+              "y": 215,
+              "state": "visible"
+            },
+            {
+              "id": 4,
+              "x": 0,
+              "y": 0,
+              "state": "outside"
+            },
+            {
+              "id": 5,
+              "x": 690,
+              "y": 207,
+              "state": "visible"
+            },
+            {
+              "id": 6,
+              "x": 789,
+              "y": 313,
+              "state": "visible"
+            },
+            {
+              "id": 7,
+              "x": 604,
+              "y": 296,
+              "state": "visible"
+            },
+            {
+              "id": 8,
+              "x": 789,
+              "y": 403,
+              "state": "visible"
+            },
+            {
+              "id": 9,
+              "x": 542,
+              "y": 415,
+              "state": "visible"
+            },
+            {
+              "id": 10,
+              "x": 865,
+              "y": 507,
+              "state": "visible"
+            },
+            {
+              "id": 11,
+              "x": 577,
+              "y": 530,
+              "state": "visible"
+            },
+            {
+              "id": 12,
+              "x": 738,
+              "y": 465,
+              "state": "occluded"
+            },
+            {
+              "id": 13,
+              "x": 633,
+              "y": 465,
+              "state": "occluded"
+            },
+            {
+              "id": 14,
+              "x": 0,
+              "y": 0,
+              "state": "outside"
+            },
+            {
+              "id": 15,
+              "x": 0,
+              "y": 0,
+              "state": "outside"
+            },
+            {
+              "id": 16,
+              "x": 0,
+              "y": 0,
+              "state": "outside"
+            },
+            {
+              "id": 17,
+              "x": 0,
+              "y": 0,
+              "state": "outside"
+            }
+          ]
+        }
+      ],
+      "actual_after": "handoff/Vu/after/pose.xml",
+      "integration_verification": "Actual after XML matches approved target by image/seat/ID; not an independent re-check of live CVAT canvas"
+    },
+    {
+      "image": "d22_wa13.jpg",
+      "kind": "pose",
+      "primary_owner": "Van",
+      "independent_owner": "Vu",
+      "status": "APPLIED_AND_ACTUAL_AFTER_RECEIVED",
+      "adjudicator": "Codex, theo yêu cầu Minh; không ký thay Văn/Vũ",
+      "evidence": "Trẻ quay về trái ảnh: ID3 phía xa không rõ mắt nhưng suy được từ đầu/mắt gần, chọn occluded thay vì visible; ID5 tai xa không suy đủ chắc nên outside. Hai hông bị quần/áo và tay che, occluded. ID16/17 cũ nằm trên phần chân sát đáy, không thấy rõ khớp cổ chân; đặt outside thay vì chứng nhận visible ở cẳng chân/đáy ảnh. Giữ gối theo trục chân, chỉnh khuỷu/cổ tay về khớp thay vì giữa bàn tay.",
+      "changes": [
+        {
+          "seat": "S3",
+          "points": [
+            {
+              "id": 1,
+              "x": 244,
+              "y": 432,
+              "state": "visible"
+            },
+            {
+              "id": 2,
+              "x": 263,
+              "y": 420,
+              "state": "visible"
+            },
+            {
+              "id": 3,
+              "x": 249,
+              "y": 420,
+              "state": "occluded"
+            },
+            {
+              "id": 4,
+              "x": 301,
+              "y": 427,
+              "state": "visible"
+            },
+            {
+              "id": 5,
+              "x": 0,
+              "y": 0,
+              "state": "outside"
+            },
+            {
+              "id": 6,
+              "x": 302,
+              "y": 461,
+              "state": "visible"
+            },
+            {
+              "id": 7,
+              "x": 243,
+              "y": 462,
+              "state": "visible"
+            },
+            {
+              "id": 8,
+              "x": 291,
+              "y": 503,
+              "state": "visible"
+            },
+            {
+              "id": 9,
+              "x": 219,
+              "y": 498,
+              "state": "visible"
+            },
+            {
+              "id": 10,
+              "x": 277,
+              "y": 530,
+              "state": "visible"
+            },
+            {
+              "id": 11,
+              "x": 202,
+              "y": 525,
+              "state": "visible"
+            },
+            {
+              "id": 12,
+              "x": 265,
+              "y": 551,
+              "state": "occluded"
+            },
+            {
+              "id": 13,
+              "x": 223,
+              "y": 546,
+              "state": "occluded"
+            },
+            {
+              "id": 14,
+              "x": 248,
+              "y": 597,
+              "state": "visible"
+            },
+            {
+              "id": 15,
+              "x": 182,
+              "y": 594,
+              "state": "visible"
+            },
+            {
+              "id": 16,
+              "x": 0,
+              "y": 0,
+              "state": "outside"
+            },
+            {
+              "id": 17,
+              "x": 0,
+              "y": 0,
+              "state": "outside"
+            }
+          ]
+        }
+      ],
+      "actual_after": "handoff/Van/after/pose.xml",
+      "integration_verification": "Actual after XML matches approved target by image/seat/ID; not an independent re-check of live CVAT canvas"
+    },
+    {
+      "image": "d22_wa20.jpg",
+      "kind": "pose",
+      "primary_owner": "Vu",
+      "independent_owner": "Van",
+      "status": "APPLIED_AND_ACTUAL_AFTER_RECEIVED",
+      "adjudicator": "Codex, theo yêu cầu Minh; không ký thay Văn/Vũ",
+      "evidence": "Hai hông bị vạt áo/tay che nhưng có căn cứ, ID12/13 occluded. Cổ chân trái ID17 thấy chỗ nối ống quần/giày nên visible; không lấy tâm đế giày. Điều chỉnh vai/khuỷu/cổ tay theo nếp gập tay; gối theo đoạn đùi-cẳng chân, không đặt trên giữa đùi. ID4 tai xa giữ outside.",
+      "changes": [
+        {
+          "seat": "S5",
+          "points": [
+            {
+              "id": 1,
+              "x": 712,
+              "y": 296,
+              "state": "visible"
+            },
+            {
+              "id": 2,
+              "x": 723,
+              "y": 281,
+              "state": "visible"
+            },
+            {
+              "id": 3,
+              "x": 700,
+              "y": 281,
+              "state": "visible"
+            },
+            {
+              "id": 4,
+              "x": 0,
+              "y": 0,
+              "state": "outside"
+            },
+            {
+              "id": 5,
+              "x": 662,
+              "y": 284,
+              "state": "visible"
+            },
+            {
+              "id": 6,
+              "x": 715,
+              "y": 329,
+              "state": "visible"
+            },
+            {
+              "id": 7,
+              "x": 630,
+              "y": 327,
+              "state": "visible"
+            },
+            {
+              "id": 8,
+              "x": 734,
+              "y": 383,
+              "state": "visible"
+            },
+            {
+              "id": 9,
+              "x": 626,
+              "y": 392,
+              "state": "visible"
+            },
+            {
+              "id": 10,
+              "x": 741,
+              "y": 407,
+              "state": "visible"
+            },
+            {
+              "id": 11,
+              "x": 651,
+              "y": 420,
+              "state": "visible"
+            },
+            {
+              "id": 12,
+              "x": 704,
+              "y": 413,
+              "state": "occluded"
+            },
+            {
+              "id": 13,
+              "x": 649,
+              "y": 420,
+              "state": "occluded"
+            },
+            {
+              "id": 14,
+              "x": 770,
+              "y": 458,
+              "state": "visible"
+            },
+            {
+              "id": 15,
+              "x": 674,
+              "y": 466,
+              "state": "visible"
+            },
+            {
+              "id": 16,
+              "x": 805,
+              "y": 516,
+              "state": "visible"
+            },
+            {
+              "id": 17,
+              "x": 687,
+              "y": 513,
+              "state": "visible"
+            }
+          ]
+        }
+      ],
+      "actual_after": "handoff/Vu/after/pose.xml",
+      "integration_verification": "Actual after XML matches approved target by image/seat/ID; not an independent re-check of live CVAT canvas"
+    }
+  ],
+  "scope_decisions": [
+    {
+      "image": "d22_wa05.jpg",
+      "seat": "S3",
+      "owner": "Van",
+      "decision": "OUT_OF_SCOPE",
+      "action": "Keep person/child_seat OMS and pose image node, no skeleton",
+      "reason": "Ảnh gốc và crop tăng sáng gamma0.5/0.3 chỉ thấy một phần thân/chân trong ghế quay ngược; không định vị được mốc đầu ID1-5 đáng tin trong tolerance20px, cũng không xác nhận được>=6khớp visible. Không có head evidence để xếp UNCERTAIN_SCOPE. Không đồng nghĩa không có người.",
+      "evidence_local": "work/peer_review_20261208/w05_scope_gamma.png",
+      "crop_original_xyxy": [
+        0,
+        330,
+        430,
+        640
+      ],
+      "image_sha256": "df3a2c7e552ab554b2b7e79dd9706e791c888f42bb9486703ec73579ca9a8537",
+      "execution_status": "CONFIRMED_IN_RECEIVED_ACTUAL_AFTER"
+    },
+    {
+      "image": "d22_wa03.jpg",
+      "seat": "S3",
+      "owner": "Minh",
+      "decision": "OUT_OF_SCOPE",
+      "action": "Remove S3 skeleton only from new review target; retain frozen export and OMS box",
+      "reason": "5visible; ID1-5alloutside. Không đủ visible, không có head visible/occluded. Không yêu cầu xóa person OMS. Target cuối chỉ skeleton đủ scope, snapshot cũ giữ riêng truy vết.",
+      "execution_status": "CONFIRMED_IN_RECEIVED_ACTUAL_AFTER"
+    }
+  ],
+  "additional_shape_actions": [
+    {
+      "owner": "Vu",
+      "image": "d22_wa07.jpg",
+      "label": "child_seat",
+      "seat": "S3",
+      "occluded": false,
+      "reason": "Áp dụng nhất quán quy ước occluded cho vật che; không bật chỉ do crop/tối"
+    },
+    {
+      "owner": "Vu",
+      "image": "d22_wa09.jpg",
+      "label": "child_seat",
+      "seat": "S3",
+      "occluded": false,
+      "reason": "Áp dụng nhất quán quy ước occluded cho vật che; không bật chỉ do crop/tối"
+    },
+    {
+      "owner": "Vu",
+      "image": "d22_wa09.jpg",
+      "label": "person",
+      "seat": "S5",
+      "occluded": false,
+      "reason": "Áp dụng nhất quán quy ước occluded cho vật che; không bật chỉ do crop/tối"
+    },
+    {
+      "owner": "Vu",
+      "image": "d22_wa19.jpg",
+      "label": "person",
+      "seat": "S5",
+      "occluded": false,
+      "reason": "Áp dụng nhất quán quy ước occluded cho vật che; không bật chỉ do crop/tối"
+    },
+    {
+      "owner": "Vu",
+      "image": "d22_wa20.jpg",
+      "label": "child_seat",
+      "seat": "S3",
+      "occluded": false,
+      "reason": "Áp dụng nhất quán quy ước occluded cho vật che; không bật chỉ do crop/tối"
+    },
+    {
+      "owner": "Vu",
+      "image": "d22_wa20.jpg",
+      "label": "child_seat",
+      "seat": "S5",
+      "occluded": true,
+      "reason": "Áp dụng nhất quán quy ước occluded cho vật che; không bật chỉ do crop/tối"
+    }
+  ]
+}

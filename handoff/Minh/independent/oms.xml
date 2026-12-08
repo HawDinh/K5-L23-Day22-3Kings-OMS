@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="d22_wa13.jpg" width="960" height="640">
+    <box label="person" source="file" occluded="0" xtl="114.00" ytl="386.00" xbr="321.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">unknown</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+    <box label="child_seat" source="file" occluded="1" xtl="71.00" ytl="341.00" xbr="385.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+    <box label="item" source="file" occluded="0" xtl="494.00" ytl="312.00" xbr="823.00" ybr="524.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+    </box>
+  </image>
+  <image id="1" name="d22_wa17.jpg" width="960" height="640">
+    <box label="person" source="file" occluded="0" xtl="120.00" ytl="237.00" xbr="368.00" ybr="584.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+    <box label="child_seat" source="file" occluded="1" xtl="134.00" ytl="209.00" xbr="404.00" ybr="639.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+    <box label="child_seat" source="manual" occluded="0" xtl="562.00" ytl="173.96" xbr="918.00" ybr="640.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+    </box>
+  </image>
+</annotations>

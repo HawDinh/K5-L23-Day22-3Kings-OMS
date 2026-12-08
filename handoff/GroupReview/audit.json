@@ -1,0 +1,1090 @@
+{
+  "remote_sha": "9572a8a49cda1683ec8097a0e37622b30b3d3a5a",
+  "candidate_sources": {
+    "Minh": {
+      "oms": "handoff/Minh/snapshots/pre_final_review/oms.xml",
+      "pose": "handoff/Minh/snapshots/pre_final_review/pose.xml"
+    },
+    "Van": {
+      "oms": "handoff/Van/before/oms.xml",
+      "pose": "handoff/Van/before/pose.xml"
+    },
+    "Vu": {
+      "oms": "handoff/Vu/before/oms.xml",
+      "pose": "handoff/Vu/before/pose.xml"
+    }
+  },
+  "summaries": {
+    "Minh_after_oms": {
+      "n_images": 6,
+      "n_boxes": 9,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "Minh_after_pose": {
+      "n_images": 2,
+      "n_boxes": 0,
+      "n_poses": 3,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "Minh_independent_oms": {
+      "n_images": 2,
+      "n_boxes": 6,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 2
+    },
+    "Minh_independent_pose": {
+      "n_images": 1,
+      "n_boxes": 0,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "Van_before_oms": {
+      "n_images": 7,
+      "n_boxes": 16,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 5
+    },
+    "Van_before_pose": {
+      "n_images": 3,
+      "n_boxes": 0,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "Van_independent_oms": {
+      "n_images": 1,
+      "n_boxes": 3,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 1
+    },
+    "Van_independent_pose": {
+      "n_images": 1,
+      "n_boxes": 0,
+      "n_poses": 1,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "Vu_before_oms": {
+      "n_images": 7,
+      "n_boxes": 16,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 3
+    },
+    "Vu_before_pose": {
+      "n_images": 3,
+      "n_boxes": 0,
+      "n_poses": 4,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "Vu_independent_oms": {
+      "n_images": 2,
+      "n_boxes": 5,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 1
+    },
+    "Vu_independent_pose": {
+      "n_images": 1,
+      "n_boxes": 0,
+      "n_poses": 1,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "candidate": {
+      "n_images": 20,
+      "n_boxes": 41,
+      "n_poses": 9,
+      "n_error": 0,
+      "n_review": 8
+    }
+  },
+  "paired_annotations": [
+    {
+      "kind": "oms",
+      "image": "d22_wa13.jpg",
+      "primary_author": "Van",
+      "independent_author": "Minh",
+      "primary_path": "handoff/Van/before/oms.xml",
+      "independent_path": "handoff/Minh/independent/oms.xml",
+      "only_primary": [],
+      "only_independent": [],
+      "matches": [
+        {
+          "label": "child_seat",
+          "seat": "S3",
+          "bbox_iou": 0.9301,
+          "primary_bbox": [
+            54.0,
+            336.0,
+            384.0,
+            639.0
+          ],
+          "independent_bbox": [
+            71.0,
+            341.0,
+            385.0,
+            639.0
+          ],
+          "differences": {}
+        },
+        {
+          "label": "item",
+          "seat": "S5",
+          "bbox_iou": 0.8561,
+          "primary_bbox": [
+            537.0,
+            310.0,
+            824.0,
+            525.0
+          ],
+          "independent_bbox": [
+            494.0,
+            312.0,
+            823.0,
+            524.0
+          ],
+          "differences": {}
+        },
+        {
+          "label": "person",
+          "seat": "S3",
+          "bbox_iou": 0.9769,
+          "primary_bbox": [
+            114.0,
+            385.0,
+            317.0,
+            639.0
+          ],
+          "independent_bbox": [
+            114.0,
+            386.0,
+            321.0,
+            639.0
+          ],
+          "differences": {
+            "belt": {
+              "primary": "not_fastened",
+              "independent": "unknown"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "oms",
+      "image": "d22_wa17.jpg",
+      "primary_author": "Vu",
+      "independent_author": "Minh",
+      "primary_path": "handoff/Vu/before/oms.xml",
+      "independent_path": "handoff/Minh/independent/oms.xml",
+      "only_primary": [],
+      "only_independent": [],
+      "matches": [
+        {
+          "label": "child_seat",
+          "seat": "S3",
+          "bbox_iou": 0.9792,
+          "primary_bbox": [
+            137.0,
+            210.0,
+            402.0,
+            639.0
+          ],
+          "independent_bbox": [
+            134.0,
+            209.0,
+            404.0,
+            639.0
+          ],
+          "differences": {}
+        },
+        {
+          "label": "child_seat",
+          "seat": "S5",
+          "bbox_iou": 0.9874,
+          "primary_bbox": [
+            562.0,
+            173.0,
+            915.0,
+            639.0
+          ],
+          "independent_bbox": [
+            562.0,
+            173.96,
+            918.0,
+            640.0
+          ],
+          "differences": {}
+        },
+        {
+          "label": "person",
+          "seat": "S3",
+          "bbox_iou": 0.9807,
+          "primary_bbox": [
+            116.55,
+            236.49,
+            366.97,
+            583.97
+          ],
+          "independent_bbox": [
+            120.0,
+            237.0,
+            368.0,
+            584.0
+          ],
+          "differences": {
+            "belt": {
+              "primary": "unknown",
+              "independent": "not_fastened"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "pose",
+      "image": "d22_wa08.jpg",
+      "primary_author": "Vu",
+      "independent_author": "Minh",
+      "primary_path": "handoff/Vu/before/pose.xml",
+      "independent_path": "handoff/Minh/independent/pose.xml",
+      "only_primary": [],
+      "only_independent": [],
+      "matches": [
+        {
+          "label": "person",
+          "seat": "S3",
+          "primary_scope": "IN_SCOPE",
+          "independent_scope": "IN_SCOPE",
+          "state_differences": [
+            {
+              "id": 1,
+              "primary": "occluded",
+              "independent": "visible"
+            },
+            {
+              "id": 7,
+              "primary": "visible",
+              "independent": "occluded"
+            },
+            {
+              "id": 12,
+              "primary": "visible",
+              "independent": "occluded"
+            },
+            {
+              "id": 13,
+              "primary": "visible",
+              "independent": "occluded"
+            }
+          ],
+          "coordinate_distances": [
+            {
+              "id": 1,
+              "distance_px": 6.36,
+              "primary_state": "occluded",
+              "independent_state": "visible"
+            },
+            {
+              "id": 2,
+              "distance_px": 0.99,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 3,
+              "distance_px": 3.37,
+              "primary_state": "occluded",
+              "independent_state": "occluded"
+            },
+            {
+              "id": 4,
+              "distance_px": 3.09,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 6,
+              "distance_px": 14.22,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 7,
+              "distance_px": 21.67,
+              "primary_state": "visible",
+              "independent_state": "occluded"
+            },
+            {
+              "id": 8,
+              "distance_px": 15.94,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 9,
+              "distance_px": 2.05,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 10,
+              "distance_px": 6.11,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 11,
+              "distance_px": 2.36,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 12,
+              "distance_px": 18.8,
+              "primary_state": "visible",
+              "independent_state": "occluded"
+            },
+            {
+              "id": 13,
+              "distance_px": 7.31,
+              "primary_state": "visible",
+              "independent_state": "occluded"
+            },
+            {
+              "id": 14,
+              "distance_px": 3.94,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 15,
+              "distance_px": 2.45,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 16,
+              "distance_px": 19.08,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 17,
+              "distance_px": 19.5,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            }
+          ]
+        },
+        {
+          "label": "person",
+          "seat": "S5",
+          "primary_scope": "IN_SCOPE",
+          "independent_scope": "IN_SCOPE",
+          "state_differences": [
+            {
+              "id": 12,
+              "primary": "visible",
+              "independent": "occluded"
+            },
+            {
+              "id": 13,
+              "primary": "visible",
+              "independent": "occluded"
+            },
+            {
+              "id": 14,
+              "primary": "visible",
+              "independent": "outside"
+            },
+            {
+              "id": 15,
+              "primary": "visible",
+              "independent": "outside"
+            }
+          ],
+          "coordinate_distances": [
+            {
+              "id": 1,
+              "distance_px": 3.51,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 2,
+              "distance_px": 0.73,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 3,
+              "distance_px": 1.43,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 5,
+              "distance_px": 2.29,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 6,
+              "distance_px": 35.71,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 7,
+              "distance_px": 25.95,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 8,
+              "distance_px": 11.71,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 9,
+              "distance_px": 13.54,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 10,
+              "distance_px": 1.28,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 11,
+              "distance_px": 5.52,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 12,
+              "distance_px": 75.33,
+              "primary_state": "visible",
+              "independent_state": "occluded"
+            },
+            {
+              "id": 13,
+              "distance_px": 15.45,
+              "primary_state": "visible",
+              "independent_state": "occluded"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "oms",
+      "image": "d22_wa08.jpg",
+      "primary_author": "Vu",
+      "independent_author": "Van",
+      "primary_path": "handoff/Vu/before/oms.xml",
+      "independent_path": "handoff/Van/independent/oms.xml",
+      "only_primary": [],
+      "only_independent": [],
+      "matches": [
+        {
+          "label": "child_seat",
+          "seat": "S3",
+          "bbox_iou": 0.9786,
+          "primary_bbox": [
+            135.99,
+            213.8,
+            404.43,
+            640.0
+          ],
+          "independent_bbox": [
+            135.08,
+            209.41,
+            403.41,
+            638.19
+          ],
+          "differences": {}
+        },
+        {
+          "label": "person",
+          "seat": "S3",
+          "bbox_iou": 0.92,
+          "primary_bbox": [
+            108.3,
+            249.79,
+            358.71,
+            552.9
+          ],
+          "independent_bbox": [
+            97.0,
+            248.39,
+            360.8,
+            561.14
+          ],
+          "differences": {}
+        },
+        {
+          "label": "person",
+          "seat": "S5",
+          "bbox_iou": 0.9619,
+          "primary_bbox": [
+            531.25,
+            95.2,
+            960.0,
+            640.0
+          ],
+          "independent_bbox": [
+            522.16,
+            90.66,
+            957.29,
+            638.19
+          ],
+          "differences": {
+            "occluded": {
+              "primary": true,
+              "independent": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "pose",
+      "image": "d22_wa20.jpg",
+      "primary_author": "Vu",
+      "independent_author": "Van",
+      "primary_path": "handoff/Vu/before/pose.xml",
+      "independent_path": "handoff/Van/independent/pose.xml",
+      "only_primary": [],
+      "only_independent": [],
+      "matches": [
+        {
+          "label": "person",
+          "seat": "S5",
+          "primary_scope": "IN_SCOPE",
+          "independent_scope": "IN_SCOPE",
+          "state_differences": [
+            {
+              "id": 12,
+              "primary": "visible",
+              "independent": "occluded"
+            },
+            {
+              "id": 17,
+              "primary": "occluded",
+              "independent": "visible"
+            }
+          ],
+          "coordinate_distances": [
+            {
+              "id": 1,
+              "distance_px": 0.93,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 2,
+              "distance_px": 3.4,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 3,
+              "distance_px": 5.88,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 5,
+              "distance_px": 4.58,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 6,
+              "distance_px": 14.4,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 7,
+              "distance_px": 22.74,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 8,
+              "distance_px": 24.4,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 9,
+              "distance_px": 25.8,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 10,
+              "distance_px": 25.67,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 11,
+              "distance_px": 29.95,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 12,
+              "distance_px": 24.69,
+              "primary_state": "visible",
+              "independent_state": "occluded"
+            },
+            {
+              "id": 13,
+              "distance_px": 9.92,
+              "primary_state": "occluded",
+              "independent_state": "occluded"
+            },
+            {
+              "id": 14,
+              "distance_px": 27.7,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 15,
+              "distance_px": 33.41,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 16,
+              "distance_px": 21.04,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 17,
+              "distance_px": 15.85,
+              "primary_state": "occluded",
+              "independent_state": "visible"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "oms",
+      "image": "d22_wa11.jpg",
+      "primary_author": "Minh",
+      "independent_author": "Vu",
+      "primary_path": "handoff/Minh/snapshots/pre_final_review/oms.xml",
+      "independent_path": "handoff/Vu/independent/oms.xml",
+      "only_primary": [],
+      "only_independent": [],
+      "matches": [
+        {
+          "label": "person",
+          "seat": "S3",
+          "bbox_iou": 0.9979,
+          "primary_bbox": [
+            0.0,
+            83.0,
+            398.0,
+            639.0
+          ],
+          "independent_bbox": [
+            0.0,
+            82.83,
+            398.69,
+            638.95
+          ],
+          "differences": {
+            "occluded": {
+              "primary": false,
+              "independent": true
+            }
+          }
+        },
+        {
+          "label": "person",
+          "seat": "S5",
+          "bbox_iou": 0.9622,
+          "primary_bbox": [
+            552.0,
+            214.0,
+            959.0,
+            639.0
+          ],
+          "independent_bbox": [
+            554.6,
+            202.1,
+            960.0,
+            640.0
+          ],
+          "differences": {
+            "belt": {
+              "primary": "unknown",
+              "independent": "not_fastened"
+            },
+            "occluded": {
+              "primary": false,
+              "independent": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "oms",
+      "image": "d22_wa15.jpg",
+      "primary_author": "Van",
+      "independent_author": "Vu",
+      "primary_path": "handoff/Van/before/oms.xml",
+      "independent_path": "handoff/Vu/independent/oms.xml",
+      "only_primary": [],
+      "only_independent": [],
+      "matches": [
+        {
+          "label": "child_seat",
+          "seat": "S5",
+          "bbox_iou": 0.9566,
+          "primary_bbox": [
+            550.0,
+            211.0,
+            828.0,
+            636.0
+          ],
+          "independent_bbox": [
+            547.4,
+            208.96,
+            820.51,
+            637.35
+          ],
+          "differences": {}
+        },
+        {
+          "label": "person",
+          "seat": "S3",
+          "bbox_iou": 0.9914,
+          "primary_bbox": [
+            0.0,
+            99.0,
+            427.0,
+            639.0
+          ],
+          "independent_bbox": [
+            0.0,
+            97.38,
+            425.39,
+            640.0
+          ],
+          "differences": {
+            "occluded": {
+              "primary": false,
+              "independent": true
+            }
+          }
+        },
+        {
+          "label": "person",
+          "seat": "S5",
+          "bbox_iou": 0.9161,
+          "primary_bbox": [
+            609.0,
+            230.0,
+            815.0,
+            572.0
+          ],
+          "independent_bbox": [
+            595.7,
+            233.68,
+            811.98,
+            571.95
+          ],
+          "differences": {}
+        }
+      ]
+    },
+    {
+      "kind": "pose",
+      "image": "d22_wa13.jpg",
+      "primary_author": "Van",
+      "independent_author": "Vu",
+      "primary_path": "handoff/Van/before/pose.xml",
+      "independent_path": "handoff/Vu/independent/pose.xml",
+      "only_primary": [],
+      "only_independent": [],
+      "matches": [
+        {
+          "label": "person",
+          "seat": "S3",
+          "primary_scope": "IN_SCOPE",
+          "independent_scope": "IN_SCOPE",
+          "state_differences": [
+            {
+              "id": 3,
+              "primary": "outside",
+              "independent": "visible"
+            },
+            {
+              "id": 12,
+              "primary": "occluded",
+              "independent": "visible"
+            },
+            {
+              "id": 13,
+              "primary": "occluded",
+              "independent": "visible"
+            }
+          ],
+          "coordinate_distances": [
+            {
+              "id": 1,
+              "distance_px": 8.41,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 2,
+              "distance_px": 8.7,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 4,
+              "distance_px": 4.89,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 6,
+              "distance_px": 7.92,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 7,
+              "distance_px": 12.84,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 8,
+              "distance_px": 11.49,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 9,
+              "distance_px": 18.01,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 10,
+              "distance_px": 15.71,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 11,
+              "distance_px": 21.57,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 12,
+              "distance_px": 16.83,
+              "primary_state": "occluded",
+              "independent_state": "visible"
+            },
+            {
+              "id": 13,
+              "distance_px": 20.64,
+              "primary_state": "occluded",
+              "independent_state": "visible"
+            },
+            {
+              "id": 14,
+              "distance_px": 28.71,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 15,
+              "distance_px": 15.72,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 16,
+              "distance_px": 11.06,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            },
+            {
+              "id": 17,
+              "distance_px": 20.69,
+              "primary_state": "visible",
+              "independent_state": "visible"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pose_audit": [
+    {
+      "image": "d22_wa01.jpg",
+      "owner": "Minh",
+      "seat": "S3",
+      "label": "person",
+      "points": 17,
+      "counts": {
+        "visible": 9,
+        "occluded": 4,
+        "outside": 4
+      },
+      "scope": "IN_SCOPE",
+      "matches_person_box": true
+    },
+    {
+      "image": "d22_wa03.jpg",
+      "owner": "Minh",
+      "seat": "S5",
+      "label": "person",
+      "points": 17,
+      "counts": {
+        "visible": 10,
+        "occluded": 3,
+        "outside": 4
+      },
+      "scope": "IN_SCOPE",
+      "matches_person_box": true
+    },
+    {
+      "image": "d22_wa03.jpg",
+      "owner": "Minh",
+      "seat": "S3",
+      "label": "person",
+      "points": 17,
+      "counts": {
+        "outside": 9,
+        "visible": 5,
+        "occluded": 3
+      },
+      "scope": "OUT_OF_SCOPE",
+      "matches_person_box": true
+    },
+    {
+      "image": "d22_wa04.jpg",
+      "owner": "Van",
+      "seat": "S3",
+      "label": "person",
+      "points": 17,
+      "counts": {
+        "visible": 14,
+        "occluded": 3
+      },
+      "scope": "IN_SCOPE",
+      "matches_person_box": true
+    },
+    {
+      "image": "d22_wa13.jpg",
+      "owner": "Van",
+      "seat": "S3",
+      "label": "person",
+      "points": 17,
+      "counts": {
+        "visible": 13,
+        "outside": 2,
+        "occluded": 2
+      },
+      "scope": "IN_SCOPE",
+      "matches_person_box": true
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "owner": "Vu",
+      "seat": "S3",
+      "label": "person",
+      "points": 17,
+      "counts": {
+        "occluded": 2,
+        "visible": 14,
+        "outside": 1
+      },
+      "scope": "IN_SCOPE",
+      "matches_person_box": true
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "owner": "Vu",
+      "seat": "S5",
+      "label": "person",
+      "points": 17,
+      "counts": {
+        "visible": 14,
+        "outside": 3
+      },
+      "scope": "IN_SCOPE",
+      "matches_person_box": true
+    },
+    {
+      "image": "d22_wa09.jpg",
+      "owner": "Vu",
+      "seat": "S5",
+      "label": "person",
+      "points": 17,
+      "counts": {
+        "outside": 10,
+        "visible": 6,
+        "occluded": 1
+      },
+      "scope": "IN_SCOPE",
+      "matches_person_box": true
+    },
+    {
+      "image": "d22_wa20.jpg",
+      "owner": "Vu",
+      "seat": "S5",
+      "label": "person",
+      "points": 17,
+      "counts": {
+        "visible": 14,
+        "occluded": 2,
+        "outside": 1
+      },
+      "scope": "IN_SCOPE",
+      "matches_person_box": true
+    }
+  ],
+  "person_without_skeleton_on_pose_image": [
+    {
+      "image": "d22_wa05.jpg",
+      "seat": "S3",
+      "owner": "Van"
+    }
+  ],
+  "decision": "Historical pre-review audit retained; current integrated group uses actual after from all3members. See FINAL_SUBMISSION.md and qc/submission_verification.json.",
+  "snapshot_decision": "HOLD: Van and Vu after exports absent; peer review not signed; w05 scope unresolved; team size checker requires 4-5; Minh before is preserved AI import snapshot.",
+  "latest_review": "handoff/GroupReview/review_decisions.json",
+  "current_submission": "exports/after/"
+}

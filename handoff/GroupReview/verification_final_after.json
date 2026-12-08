@@ -1,0 +1,90 @@
+{
+  "date_local": "2026-12-08",
+  "minh_status": "READY_ACTUAL_CVAT_AFTER_EXPORTED",
+  "actual_primary": {
+    "n_images": 6,
+    "n_boxes": 9,
+    "n_poses": 2,
+    "n_error": 0,
+    "n_review": 0
+  },
+  "all_four_files": {
+    "after_oms": {
+      "n_images": 6,
+      "n_boxes": 9,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "after_pose": {
+      "n_images": 2,
+      "n_boxes": 0,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "independent_oms": {
+      "n_images": 2,
+      "n_boxes": 6,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 2
+    },
+    "independent_pose": {
+      "n_images": 1,
+      "n_boxes": 0,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 0
+    }
+  },
+  "current_group_candidate": {
+    "n_images": 20,
+    "n_boxes": 41,
+    "n_poses": 8,
+    "n_error": 0,
+    "n_review": 8
+  },
+  "change_proof": "handoff/Minh/final_after_change_proof.json; only two authorized edits; actual exports match target",
+  "sha256_and_immutable_snapshots": "PASS",
+  "target_rebuild": "PASS; deterministic; sources now point to immutable pre_final_review",
+  "xml_without_metadata": 28,
+  "qc_schema": {
+    "Minh": {
+      "items": 8,
+      "review_rows": 20,
+      "status": "PASS"
+    },
+    "group": {
+      "items": 8,
+      "review_rows": 59,
+      "status": "PASS"
+    }
+  },
+  "pytest": {
+    "exit_code": 0,
+    "stdout": "......................................                                   [100%]\n",
+    "stderr": ""
+  },
+  "roster": {
+    "status": "ACCEPTED_EXCEPTION",
+    "actual_members": 3,
+    "mentor_evidence": "qc/mentor_roster_exception.json",
+    "default_checker_message": "TEAM.md: list 4 or 5 members with distinct MSSVs in the Thành viên table",
+    "core_checker_unchanged": true
+  },
+  "default_full_submission": {
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "invalid input: missing or empty submission file: exports/after/oms.xml\n",
+    "reason": "Whole-group final exports absent; Van/Vu actual after pending. Three-person exception is accepted separately."
+  },
+  "remote_checked": "origin/main9572a8a; Van/Vu after only README; no new actual XML",
+  "group_remaining": "Receive real Van/Vu after exports, check and merge. No additional roster approval or Minh re-export required.",
+  "authored_links": {
+    "status": "PASS",
+    "files": 17
+  },
+  "historical_snapshot": true,
+  "superseded_by": "qc/submission_verification.json"
+}

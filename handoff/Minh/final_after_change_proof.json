@@ -1,0 +1,54 @@
+{
+  "updated_local": "2026-12-08T17:43:33.830103+07:00",
+  "proof": [
+    {
+      "kind": "oms",
+      "task": 39,
+      "job": 38,
+      "changes": [
+        {
+          "image": "d22_wa11.jpg",
+          "seat": "S5",
+          "field": "bbox",
+          "before": [
+            552.0,
+            214.0,
+            959.0,
+            639.0
+          ],
+          "after": [
+            552.0,
+            202.0,
+            960.0,
+            640.0
+          ]
+        }
+      ],
+      "all_other_labels_points_attributes_unchanged": true,
+      "actual_export_matches_target": true,
+      "archive_name": "Lab22_Minh_task39_OMS_after_review_20261208.zip",
+      "raw_zip_sha256": "cd798b4084e93a9862542b7e7297bf360c27d79bc86cf56c8fd7decc5c30121f",
+      "clean_xml_sha256": "f746388b250dfdbcb3d363da085ed69dd221e4f7f3cecdf8f1897fca00a5590f"
+    },
+    {
+      "kind": "pose",
+      "task": 40,
+      "job": 39,
+      "changes": [
+        {
+          "image": "d22_wa03.jpg",
+          "seat": "S3",
+          "field": "skeleton",
+          "before": "present OUT_OF_SCOPE",
+          "after": "removed; person OMS retained; S5 skeleton retained"
+        }
+      ],
+      "all_other_labels_points_attributes_unchanged": true,
+      "actual_export_matches_target": true,
+      "archive_name": "Lab22_Minh_task40_Pose_after_review_20261208.zip",
+      "raw_zip_sha256": "764c86118ab1dbd89ff75fb697e869049c2c74e4d4836f63904efba3c6f9571e",
+      "clean_xml_sha256": "95d8eb36e0c510618cd0ab135343c374b860018a28d59dac365b7bd6c4bd0df7"
+    }
+  ],
+  "independent_and_before": "unchanged"
+}

@@ -1,0 +1,293 @@
+{
+  "date_local": "2026-12-08",
+  "review_decisions": 8,
+  "scope_decisions": {
+    "w03/S3": "OUT_OF_SCOPE",
+    "w05/S3": "OUT_OF_SCOPE"
+  },
+  "authority": "Codex review at Minh request; not teammate signatures; no live CVAT edits performed",
+  "summaries": {
+    "review_target_Minh_oms": {
+      "n_images": 6,
+      "n_boxes": 9,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "review_target_Minh_pose": {
+      "n_images": 2,
+      "n_boxes": 0,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "review_target_Van_oms": {
+      "n_images": 7,
+      "n_boxes": 16,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 5
+    },
+    "review_target_Van_pose": {
+      "n_images": 3,
+      "n_boxes": 0,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "review_target_Vu_oms": {
+      "n_images": 7,
+      "n_boxes": 16,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 3
+    },
+    "review_target_Vu_pose": {
+      "n_images": 3,
+      "n_boxes": 0,
+      "n_poses": 4,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "reviewed_candidate": {
+      "n_images": 20,
+      "n_boxes": 41,
+      "n_poses": 8,
+      "n_error": 0,
+      "n_review": 8
+    }
+  },
+  "commands": {
+    "review_target_Minh_oms": [
+      {
+        "args": [
+          "normalize",
+          "--input",
+          "handoff/GroupReview/review_targets/Minh/oms.xml",
+          "--manifest",
+          "work/images.jsonl",
+          "--out",
+          "work/review_targets_check/review_target_Minh_oms"
+        ],
+        "exit_code": 0,
+        "stdout": "normalized 6 images -> work/review_targets_check/review_target_Minh_oms\n",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "check",
+          "--input",
+          "work/review_targets_check/review_target_Minh_oms",
+          "--out",
+          "handoff/GroupReview/checker/review_target_Minh_oms",
+          "--config",
+          "config/lab.yaml",
+          "--fail-on-confirmed-errors"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"n_images\": 6, \"n_boxes\": 9, \"n_poses\": 0, \"n_error\": 0, \"n_review\": 0}\n",
+        "stderr": ""
+      }
+    ],
+    "review_target_Minh_pose": [
+      {
+        "args": [
+          "normalize",
+          "--input",
+          "handoff/GroupReview/review_targets/Minh/pose.xml",
+          "--manifest",
+          "work/images.jsonl",
+          "--out",
+          "work/review_targets_check/review_target_Minh_pose"
+        ],
+        "exit_code": 0,
+        "stdout": "normalized 2 images -> work/review_targets_check/review_target_Minh_pose\n",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "check",
+          "--input",
+          "work/review_targets_check/review_target_Minh_pose",
+          "--out",
+          "handoff/GroupReview/checker/review_target_Minh_pose",
+          "--config",
+          "config/lab.yaml",
+          "--fail-on-confirmed-errors"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"n_images\": 2, \"n_boxes\": 0, \"n_poses\": 2, \"n_error\": 0, \"n_review\": 0}\n",
+        "stderr": ""
+      }
+    ],
+    "review_target_Van_oms": [
+      {
+        "args": [
+          "normalize",
+          "--input",
+          "handoff/GroupReview/review_targets/Van/oms.xml",
+          "--manifest",
+          "work/images.jsonl",
+          "--out",
+          "work/review_targets_check/review_target_Van_oms"
+        ],
+        "exit_code": 0,
+        "stdout": "normalized 7 images -> work/review_targets_check/review_target_Van_oms\n",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "check",
+          "--input",
+          "work/review_targets_check/review_target_Van_oms",
+          "--out",
+          "handoff/GroupReview/checker/review_target_Van_oms",
+          "--config",
+          "config/lab.yaml",
+          "--fail-on-confirmed-errors"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"n_images\": 7, \"n_boxes\": 16, \"n_poses\": 0, \"n_error\": 0, \"n_review\": 5}\n",
+        "stderr": ""
+      }
+    ],
+    "review_target_Van_pose": [
+      {
+        "args": [
+          "normalize",
+          "--input",
+          "handoff/GroupReview/review_targets/Van/pose.xml",
+          "--manifest",
+          "work/images.jsonl",
+          "--out",
+          "work/review_targets_check/review_target_Van_pose"
+        ],
+        "exit_code": 0,
+        "stdout": "normalized 3 images -> work/review_targets_check/review_target_Van_pose\n",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "check",
+          "--input",
+          "work/review_targets_check/review_target_Van_pose",
+          "--out",
+          "handoff/GroupReview/checker/review_target_Van_pose",
+          "--config",
+          "config/lab.yaml",
+          "--fail-on-confirmed-errors"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"n_images\": 3, \"n_boxes\": 0, \"n_poses\": 2, \"n_error\": 0, \"n_review\": 0}\n",
+        "stderr": ""
+      }
+    ],
+    "review_target_Vu_oms": [
+      {
+        "args": [
+          "normalize",
+          "--input",
+          "handoff/GroupReview/review_targets/Vu/oms.xml",
+          "--manifest",
+          "work/images.jsonl",
+          "--out",
+          "work/review_targets_check/review_target_Vu_oms"
+        ],
+        "exit_code": 0,
+        "stdout": "normalized 7 images -> work/review_targets_check/review_target_Vu_oms\n",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "check",
+          "--input",
+          "work/review_targets_check/review_target_Vu_oms",
+          "--out",
+          "handoff/GroupReview/checker/review_target_Vu_oms",
+          "--config",
+          "config/lab.yaml",
+          "--fail-on-confirmed-errors"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"n_images\": 7, \"n_boxes\": 16, \"n_poses\": 0, \"n_error\": 0, \"n_review\": 3}\n",
+        "stderr": ""
+      }
+    ],
+    "review_target_Vu_pose": [
+      {
+        "args": [
+          "normalize",
+          "--input",
+          "handoff/GroupReview/review_targets/Vu/pose.xml",
+          "--manifest",
+          "work/images.jsonl",
+          "--out",
+          "work/review_targets_check/review_target_Vu_pose"
+        ],
+        "exit_code": 0,
+        "stdout": "normalized 3 images -> work/review_targets_check/review_target_Vu_pose\n",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "check",
+          "--input",
+          "work/review_targets_check/review_target_Vu_pose",
+          "--out",
+          "handoff/GroupReview/checker/review_target_Vu_pose",
+          "--config",
+          "config/lab.yaml",
+          "--fail-on-confirmed-errors"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"n_images\": 3, \"n_boxes\": 0, \"n_poses\": 4, \"n_error\": 0, \"n_review\": 0}\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "source_snapshot_hashes": "PASS;6primary sources and6Minh provenance snapshots match",
+  "teammate_source_files_and_reports": "UNCHANGED vs fetched HEAD",
+  "deterministic_target_rebuild": "PASS",
+  "all_handoff_xml_metadata_free": 24,
+  "target_pose_person_link_and_coverage": "PASS;8IN_SCOPE skeletons, deliberately exclude w03S3/w05S3, retain8image nodes",
+  "qc_schema": {
+    "Minh": {
+      "items": 8,
+      "review_rows": 18,
+      "status": "PASS"
+    },
+    "group": {
+      "items": 8,
+      "review_rows": 57,
+      "status": "PASS"
+    }
+  },
+  "pytest": {
+    "exit_code": 0,
+    "stdout": "......................................                                   [100%]\n",
+    "stderr": ""
+  },
+  "submission_gate": {
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "invalid input: missing or empty submission file: exports/after/oms.xml\n",
+    "roster_message": "TEAM.md: list 4 or 5 members with distinct MSSVs in the Thành viên table"
+  },
+  "target_hashes": {
+    "review_targets/Minh/oms.xml": "c6dc0167fcba2d14fe3014c5cb50d42df9c5be0612f1b07f8c73f6d3494b47f2",
+    "review_targets/Minh/pose.xml": "f9d566a9210270e254be36126f05a9022267aa3177ebde69c94597657d9b1346",
+    "review_targets/Van/oms.xml": "5cb85dc630e633c49e7202fe6c3c156a4a8042322901f06075198500755eac7b",
+    "review_targets/Van/pose.xml": "b96b52af5aff0bb54de4c72de1d66bf6f4375559a235950f66302f067792eafa",
+    "review_targets/Vu/oms.xml": "ce57bc8e4806ec4ffa3ab6ef0f99ca22d0da29a537c5337ae4be7d07aa700f9f",
+    "review_targets/Vu/pose.xml": "7a9e55fa1c5d44cd208a26d51b0c85874a0dec06a24377db21694c4b15eacff6",
+    "reviewed_candidate/oms.xml": "4cd0eb0f3feabeb9fbb77a38f9b36807844617db096b77e3bff5a4f1cf3dc353",
+    "reviewed_candidate/pose.xml": "cca507c9084ecdf6593c81d2c0615d5a947b18c125d78105d30254744ece0cef"
+  },
+  "remaining": "Owner application and actual CVAT re-exports; roster exception, no unresolved decision in the8pairs.",
+  "authored_document_links": {
+    "files_checked": 15,
+    "status": "PASS"
+  },
+  "historical_snapshot": true,
+  "superseded_by": "qc/submission_verification.json"
+}

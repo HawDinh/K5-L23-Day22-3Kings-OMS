@@ -1,0 +1,2 @@
+rule_id,severity,image_uid,annotation_uids,seat,description,file_name
+R_PENDING,REVIEW,2e0451039b057f52,2e0451039b057f52-b1,,can_review is set,d22_wa08.jpg

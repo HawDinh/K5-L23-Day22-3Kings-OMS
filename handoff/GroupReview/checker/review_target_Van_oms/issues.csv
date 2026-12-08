@@ -1,0 +1,6 @@
+rule_id,severity,image_uid,annotation_uids,seat,description,file_name
+R_PENDING,REVIEW,7fceb871ac636a18,7fceb871ac636a18-b1,,can_review is set,d22_wa04.jpg
+R_PENDING,REVIEW,ccd364e53932983f,ccd364e53932983f-b1,,can_review is set,d22_wa05.jpg
+R_PENDING,REVIEW,a227a59d85cedf62,a227a59d85cedf62-b1,,can_review is set,d22_wa13.jpg
+R_PENDING,REVIEW,74ee075b719f8332,74ee075b719f8332-b2,,can_review is set,d22_wa15.jpg
+R_PENDING,REVIEW,a9386ad6dd959ee4,a9386ad6dd959ee4-b1,,can_review is set,d22_wa18.jpg

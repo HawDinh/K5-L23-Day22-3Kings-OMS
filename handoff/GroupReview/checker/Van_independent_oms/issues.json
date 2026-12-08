@@ -1,0 +1,13 @@
+[
+  {
+    "rule_id": "R_PENDING",
+    "severity": "REVIEW",
+    "image_uid": "2e0451039b057f52",
+    "annotation_uids": [
+      "2e0451039b057f52-b1"
+    ],
+    "description": "can_review is set",
+    "status": "open",
+    "file_name": "d22_wa08.jpg"
+  }
+]

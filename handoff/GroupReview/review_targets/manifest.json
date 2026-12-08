@@ -1,0 +1,29 @@
+{
+  "status": "Review targets, NOT actual CVAT exports after owner edits",
+  "outputs": [
+    {
+      "path": "handoff/GroupReview/review_targets/Minh/oms.xml",
+      "sha256": "f746388b250dfdbcb3d363da085ed69dd221e4f7f3cecdf8f1897fca00a5590f"
+    },
+    {
+      "path": "handoff/GroupReview/review_targets/Minh/pose.xml",
+      "sha256": "95d8eb36e0c510618cd0ab135343c374b860018a28d59dac365b7bd6c4bd0df7"
+    },
+    {
+      "path": "handoff/GroupReview/review_targets/Van/oms.xml",
+      "sha256": "cb7d8ab2bc8f97195b0956354cd7715e8378c3a3ef8e3ac2d4413a53759aa5e8"
+    },
+    {
+      "path": "handoff/GroupReview/review_targets/Van/pose.xml",
+      "sha256": "e80d65e053d21bef2a1f2e18f7aea0de06e23160da27629b3f819656c86c53e5"
+    },
+    {
+      "path": "handoff/GroupReview/review_targets/Vu/oms.xml",
+      "sha256": "9b10e1cb9ea6ef0defd999020f9f54c16e02fcde3e8fb477cf34e23022281531"
+    },
+    {
+      "path": "handoff/GroupReview/review_targets/Vu/pose.xml",
+      "sha256": "1f49c48c24cfa33fd93cac4ee58cb91c40b2ad43fb3ded2285f6de2ed18a742b"
+    }
+  ]
+}

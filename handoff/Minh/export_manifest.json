@@ -1,0 +1,220 @@
+{
+  "member": "Minh",
+  "mssv": "2A202603129",
+  "updated_local_date": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "export_date_local": "2026-12-08T12:39:17.534754+07:00",
+  "format": "CVAT for images 1.1",
+  "save_images": false,
+  "exports": [
+    {
+      "stage": "after",
+      "kind": "oms",
+      "path": "handoff/Minh/after/oms.xml",
+      "sha256": "f746388b250dfdbcb3d363da085ed69dd221e4f7f3cecdf8f1897fca00a5590f",
+      "metadata_removed": true,
+      "task": 39,
+      "job": 38,
+      "source": "Actual CVAT job export after applying final review edits on local task, saving and downloading through CVAT Requests",
+      "original_archive_name": "Lab22_Minh_task39_OMS_after_review_20261208.zip",
+      "raw_zip_sha256": "cd798b4084e93a9862542b7e7297bf360c27d79bc86cf56c8fd7decc5c30121f",
+      "snapshot_before_final_review": "handoff/Minh/snapshots/pre_final_review/oms.xml",
+      "sha256_git_lf": "f746388b250dfdbcb3d363da085ed69dd221e4f7f3cecdf8f1897fca00a5590f",
+      "original_source_bytes_sha256": "f746388b250dfdbcb3d363da085ed69dd221e4f7f3cecdf8f1897fca00a5590f"
+    },
+    {
+      "stage": "after",
+      "kind": "pose",
+      "path": "handoff/Minh/after/pose.xml",
+      "sha256": "95d8eb36e0c510618cd0ab135343c374b860018a28d59dac365b7bd6c4bd0df7",
+      "metadata_removed": true,
+      "task": 40,
+      "job": 39,
+      "source": "Actual CVAT job export after applying final review edits on local task, saving and downloading through CVAT Requests",
+      "original_archive_name": "Lab22_Minh_task40_Pose_after_review_20261208.zip",
+      "raw_zip_sha256": "764c86118ab1dbd89ff75fb697e869049c2c74e4d4836f63904efba3c6f9571e",
+      "snapshot_before_final_review": "handoff/Minh/snapshots/pre_final_review/pose.xml",
+      "sha256_git_lf": "95d8eb36e0c510618cd0ab135343c374b860018a28d59dac365b7bd6c4bd0df7",
+      "original_source_bytes_sha256": "95d8eb36e0c510618cd0ab135343c374b860018a28d59dac365b7bd6c4bd0df7"
+    },
+    {
+      "stage": "independent",
+      "kind": "oms",
+      "path": "handoff/Minh/independent/oms.xml",
+      "sha256": "22ed907512958e00d40d51996f023e9cdffce1e6cffe96e067318a37c3210d18",
+      "metadata_removed": true,
+      "task": 41,
+      "job": 40,
+      "source": "Actual CVAT task export after Minh stated review and edits were complete",
+      "original_archive_name": "Lab22_Minh_task41_OMS_independent_20261208.zip",
+      "sha256_git_lf": "22ed907512958e00d40d51996f023e9cdffce1e6cffe96e067318a37c3210d18",
+      "original_source_bytes_sha256": "22ed907512958e00d40d51996f023e9cdffce1e6cffe96e067318a37c3210d18"
+    },
+    {
+      "stage": "independent",
+      "kind": "pose",
+      "path": "handoff/Minh/independent/pose.xml",
+      "sha256": "5630e5cea08885d59164405c20396284ee72e4c0fc8ccd7a7f8796937073d475",
+      "metadata_removed": true,
+      "task": 42,
+      "job": 41,
+      "source": "Actual CVAT task export after Minh stated review and edits were complete",
+      "original_archive_name": "Lab22_Minh_task42_Pose_independent_20261208.zip",
+      "sha256_git_lf": "5630e5cea08885d59164405c20396284ee72e4c0fc8ccd7a7f8796937073d475",
+      "original_source_bytes_sha256": "5630e5cea08885d59164405c20396284ee72e4c0fc8ccd7a7f8796937073d475"
+    },
+    {
+      "stage": "before",
+      "kind": "oms",
+      "path": "handoff/Minh/before/oms.xml",
+      "sha256": "8851812cd72e761cfb4ba471c3bd030af206bc091b14b8bb3a6c5ab5740028fd",
+      "metadata_removed": true,
+      "source": "Preserved AI draft XML imported into CVAT before Minh review",
+      "limitation": "Not a historical CVAT export or original class prelabel; OMS draft already contains sample corrections",
+      "sha256_git_lf": "8851812cd72e761cfb4ba471c3bd030af206bc091b14b8bb3a6c5ab5740028fd",
+      "original_source_bytes_sha256": "03a3b35e4f445a7b3a291ae513e1c1a2e6a7ade6293a123eedcf3e0eaa67db71"
+    },
+    {
+      "stage": "before",
+      "kind": "pose",
+      "path": "handoff/Minh/before/pose.xml",
+      "sha256": "3023f8a51ac91595e1f9dc30789241aa61f9208c7ffbcbdf1f8322c6310a1f2b",
+      "metadata_removed": true,
+      "source": "Preserved AI draft XML imported into CVAT before Minh review",
+      "limitation": "Not a historical CVAT export or original class prelabel; OMS draft already contains sample corrections",
+      "sha256_git_lf": "3023f8a51ac91595e1f9dc30789241aa61f9208c7ffbcbdf1f8322c6310a1f2b",
+      "original_source_bytes_sha256": "06794028dedca7c36ea03fbb5b7ee82ca9fe7ec848fcfd0da8bba2a3356f4d90"
+    }
+  ],
+  "ai_assistance": "AI setup and sample labels; Minh reviewed and edited. Independent tasks started from empty images with AI sample assistance.",
+  "checker": {
+    "Minh_after_oms": {
+      "n_images": 6,
+      "n_boxes": 9,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "Minh_after_pose": {
+      "n_images": 2,
+      "n_boxes": 0,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "Minh_independent_oms": {
+      "n_images": 2,
+      "n_boxes": 6,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 2
+    },
+    "Minh_independent_pose": {
+      "n_images": 1,
+      "n_boxes": 0,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 0
+    }
+  },
+  "scope": {
+    "image": "d22_wa03.jpg",
+    "seat": "S3",
+    "decision": "OUT_OF_SCOPE",
+    "visible_ids": [
+      6,
+      8,
+      10,
+      11,
+      12
+    ],
+    "occluded_ids": [
+      7,
+      9,
+      13
+    ],
+    "outside_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      14,
+      15,
+      16,
+      17
+    ],
+    "reason": "5 visible (<6); all head keypoints1-5 outside, neither visible nor occluded.",
+    "retained_trace_skeleton": true,
+    "count_as_in_scope": false,
+    "final_representation": "Applied on CVAT task40/job39: removed S3 skeleton; actual exported pose contains only eligible skeletons; person OMS and S5 retained",
+    "trace_path": "handoff/Minh/snapshots/pre_final_review/pose.xml",
+    "skeleton_present_in_current_after": false
+  },
+  "status": "MINH_READY; all3actualafter integrated into complete group submission",
+  "raw_archives": "Retained privately on owner machine; excluded from clean handoff",
+  "final_review_export_date_local": "2026-12-08T17:43:33.830103+07:00",
+  "previous_primary_exports": [
+    {
+      "stage": "pre_final_review",
+      "kind": "oms",
+      "path": "handoff/Minh/snapshots/pre_final_review/oms.xml",
+      "sha256": "0ace89b16d5c232497f03466f3051cc118ab3fbf3afc52b5f74b7f040f75c952",
+      "sha256_git_lf": "0ace89b16d5c232497f03466f3051cc118ab3fbf3afc52b5f74b7f040f75c952",
+      "original_source_bytes_sha256": "0ace89b16d5c232497f03466f3051cc118ab3fbf3afc52b5f74b7f040f75c952"
+    },
+    {
+      "stage": "pre_final_review",
+      "kind": "pose",
+      "path": "handoff/Minh/snapshots/pre_final_review/pose.xml",
+      "sha256": "9e320158464d1dd6f4749321b1e43cc3a5e2d92a00706a2647f76f13ba26fd54",
+      "sha256_git_lf": "9e320158464d1dd6f4749321b1e43cc3a5e2d92a00706a2647f76f13ba26fd54",
+      "original_source_bytes_sha256": "9e320158464d1dd6f4749321b1e43cc3a5e2d92a00706a2647f76f13ba26fd54"
+    }
+  ],
+  "checker_final": {
+    "after_oms": {
+      "n_images": 6,
+      "n_boxes": 9,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "after_pose": {
+      "n_images": 2,
+      "n_boxes": 0,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "independent_oms": {
+      "n_images": 2,
+      "n_boxes": 6,
+      "n_poses": 0,
+      "n_error": 0,
+      "n_review": 2
+    },
+    "independent_pose": {
+      "n_images": 1,
+      "n_boxes": 0,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "after_combined": {
+      "n_images": 6,
+      "n_boxes": 9,
+      "n_poses": 2,
+      "n_error": 0,
+      "n_review": 0
+    },
+    "current_candidate": {
+      "n_images": 20,
+      "n_boxes": 41,
+      "n_poses": 8,
+      "n_error": 0,
+      "n_review": 8
+    }
+  },
+  "checksum_convention": "sha256 and sha256_git_lf identify the committed LF Git blob. original_source_bytes_sha256 retains the original source-byte hash, including CRLF when present. Annotation geometry/states unchanged."
+}

@@ -1,0 +1,2 @@
+# XML manifest checksums use the Git blob bytes (LF), consistently on Windows/Linux.
+*.xml text eol=lf

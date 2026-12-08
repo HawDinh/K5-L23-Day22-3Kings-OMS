@@ -1,0 +1,56 @@
+{
+  "status": "PASS_WITH_APPROVED_ROSTER_EXCEPTION",
+  "roster": {
+    "status": "ACCEPTED_EXCEPTION",
+    "members": [
+      "2a202603058",
+      "2a202603129",
+      "2a202603173"
+    ],
+    "evidence_sha256": "728ab01e317d89efe4d01cd6865d2566ab48cd7f69d0d5c9de892f1fc7f1a393",
+    "evidence": "docs/MENTOR_ROSTER_EXCEPTION.md"
+  },
+  "upstream_default": {
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "invalid input: TEAM.md: list 4 or 5 members with distinct MSSVs in the Thành viên table\n",
+    "core_checker_modified": false
+  },
+  "summaries": {
+    "before": {
+      "n_images": 20,
+      "n_boxes": 41,
+      "n_poses": 9,
+      "n_error": 0,
+      "n_review": 9
+    },
+    "after": {
+      "n_images": 20,
+      "n_boxes": 41,
+      "n_poses": 8,
+      "n_error": 0,
+      "n_review": 8
+    }
+  },
+  "after_review_rules": {
+    "R_PENDING": 8
+  },
+  "coverage": {
+    "oms_images": 20,
+    "pose_image_nodes": 8,
+    "in_scope_skeletons": 8,
+    "out_of_scope_people": [
+      "d22_wa03.jpg/S3",
+      "d22_wa05.jpg/S3"
+    ]
+  },
+  "source_and_merged_checksums": "PASS (Git LF bytes)",
+  "member_export_manifests": "PASS (18 XMLs)",
+  "actual_after_matches_review_targets": "PASS (all three members)",
+  "lossless_merge": "PASS",
+  "qc": {
+    "items": 8,
+    "open_review_rows": 0
+  },
+  "gold_scoring": "NOT_RUN; no accuracy/PCK claim"
+}

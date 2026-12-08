@@ -23,8 +23,8 @@
       "task": 36,
       "job": 34,
       "changes_applied": [
-        "d22_wa08.jpg S3: 13 keypoints updated per pose_targets.md (11 visible, 5 occluded, 1 outside)",
-        "d22_wa08.jpg S5: 13 keypoints updated per pose_targets.md (10 visible, 2 occluded, 5 outside)",
+        "d22_wa08.jpg S3: 16 keypoints updated per pose_targets.md (11 visible, 5 occluded, 1 outside)",
+        "d22_wa08.jpg S5: 14 keypoints updated per pose_targets.md (10 visible, 2 occluded, 5 outside)",
         "d22_wa09.jpg S5: unchanged (6 visible, 1 occluded, 10 outside)",
         "d22_wa20.jpg S5: 16 keypoints updated per pose_targets.md (14 visible, 2 occluded, 1 outside)"
       ],
@@ -34,5 +34,117 @@
       "clean_xml_sha256": "bca25bb8d587df4f2bcf3ea85d161d95f113526506c97f9a87f329e3da5a9c43"
     }
   ],
-  "independent_and_before": "unchanged"
+  "independent_and_before": "unchanged",
+  "counting_correction": {
+    "updated_local": "2026-12-08T21:40:41.662234+07:00",
+    "performed_by": "Codex theo yêu cầu Minh khi tích hợp nhóm",
+    "rule": "Count each ID once when state changes or non-outside coordinates change. Ignore pure coordinate changes when both states are outside. Include shifts below0.5px.",
+    "previous_wa08_claims": {
+      "S3": 13,
+      "S5": 13
+    },
+    "reason": "Exact totals are16/14. Excluding unchanged-state shifts<=0.5px reproduces13/13, but the original proof did not specify that threshold. No claim that the author originally used it.",
+    "xml_modified": false,
+    "audit": [
+      {
+        "image": "d22_wa08.jpg",
+        "seat": "S5",
+        "changed_effective_ids": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "changed_effective_count": 14,
+        "changed_above_0_5px_or_state_count": 13,
+        "minor_shifts_not_over_0_5px": [
+          {
+            "id": 7,
+            "distance_px": 0.287924
+          }
+        ]
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "seat": "S3",
+        "changed_effective_ids": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "changed_effective_count": 16,
+        "changed_above_0_5px_or_state_count": 13,
+        "minor_shifts_not_over_0_5px": [
+          {
+            "id": 3,
+            "distance_px": 0.260192
+          },
+          {
+            "id": 14,
+            "distance_px": 0.205183
+          },
+          {
+            "id": 15,
+            "distance_px": 0.443847
+          }
+        ]
+      },
+      {
+        "image": "d22_wa09.jpg",
+        "seat": "S5",
+        "changed_effective_ids": [],
+        "changed_effective_count": 0,
+        "changed_above_0_5px_or_state_count": 0,
+        "minor_shifts_not_over_0_5px": []
+      },
+      {
+        "image": "d22_wa20.jpg",
+        "seat": "S5",
+        "changed_effective_ids": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "changed_effective_count": 16,
+        "changed_above_0_5px_or_state_count": 16,
+        "minor_shifts_not_over_0_5px": []
+      }
+    ]
+  }
 }

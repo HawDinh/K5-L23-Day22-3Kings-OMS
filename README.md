@@ -1,5 +1,7 @@
 # Day 22 — OMS annotation lab
 
+Bộ nộp nhóm **3Kings, L2/class-a**: [FINAL_SUBMISSION.md](FINAL_SUBMISSION.md), đủ actualafter3thànhviên và ngoại lệmentor nhóm3người. Giữ nguyên hướng dẫn gốc bên dưới; kết quả kiểm cuối tại [qc/submission_verification.json](qc/submission_verification.json).
+
 Lab K5 L2–L3 về gán nhãn hệ thống giám sát người ngồi trong xe (OMS), làm theo nhóm 4–5 người. Ca sáng dùng `class-a`, ca chiều dùng `class-b`. Nhận gói từ Lab Coach của đúng ca.
 
 Nhóm thực hành gán box, thuộc tính ghế và pose 17 điểm trong CVAT. Nhóm dùng bản gán độc lập, phiếu QC và kết quả trước/sau review để quyết định Release, Hold hoặc Rework.

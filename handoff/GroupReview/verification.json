@@ -1,0 +1,54 @@
+{
+  "date_local": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "personal_csv_schema": {
+    "status": "PASS",
+    "qc_items": 8,
+    "review_rows": 15
+  },
+  "group_csv_schema": {
+    "status": "PASS",
+    "qc_items": 8,
+    "review_rows": 44
+  },
+  "annotation_integrity": {
+    "status": "PASS",
+    "minh_sha256_verified": 6,
+    "metadata_free_xml_files": 16,
+    "w03_S3": "OUT_OF_SCOPE: 5 visible, no visible head point"
+  },
+  "authored_markdown_links": {
+    "status": "PASS",
+    "files_checked": 9
+  },
+  "pytest": {
+    "status": "PASS",
+    "tests": 38,
+    "command": ".venv/Scripts/python.exe -m pytest -q",
+    "observed_stdout": "...................................... [100%]",
+    "exit_code": 0
+  },
+  "submission_gate": {
+    "status": "FAIL",
+    "command": ".venv/Scripts/python.exe -m oms_lab verify-submission",
+    "exit_code": 2,
+    "observed_output": "invalid input: missing or empty submission file: exports/after/oms.xml",
+    "correction_note": "CLI exit code confirmed with direct subprocess in latest review; earlier record used shell status"
+  },
+  "roster_gate": {
+    "status": "FAIL",
+    "message": "TEAM.md: list 4 or 5 members with distinct MSSVs in the Thành viên table",
+    "actual_members": 3,
+    "required_members": "4 or 5"
+  },
+  "annotation_checker": "12 current individual XMLs + candidate: 0 ERROR. Candidate 8 R_PENDING; Minh independent OMS 2 R_PENDING. See audit.json and checker/.",
+  "limitations": [
+    "No gold scoring; no accuracy claim",
+    "Van/Vu after absent",
+    "Peer review decisions open",
+    "w05 S3 pose scope unresolved",
+    "w03 S3 final export representation pending group review"
+  ],
+  "historical_snapshot": true,
+  "superseded_by": "qc/submission_verification.json"
+}

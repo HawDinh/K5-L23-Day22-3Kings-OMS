@@ -1,0 +1,20 @@
+{
+  "recorded_local_date": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "status": "ACCEPTED_EXCEPTION",
+  "actual_roster": [
+    "2A202603129",
+    "2A202603058",
+    "2A202603173"
+  ],
+  "actual_member_count": 3,
+  "source": "Minh explicitly confirmed mentor approval in chat and supplied screenshot",
+  "speaker_visible": "Lab Coach - Nguyen Duc Minh",
+  "message_time_visible": "17:34",
+  "message_date_visible": false,
+  "transcript": "Hiện tại thì cứ hoàn tất XML, QC và báo cáo để sẵn sàng nộp bài ở commit hiện tại và giữ đúng 3 thành viên thực tế trong TEAM.md nha.\nko sao đâu ah",
+  "evidence_sha256": "728ab01e317d89efe4d01cd6865d2566ab48cd7f69d0d5c9de892f1fc7f1a393",
+  "image_location": "Private local handoff mentor_evidence/20261208_roster_exception.png; screenshot excluded from clean ZIP",
+  "scope": "Accept actual three-person roster; complete XML/QC/report. Does not waive labeling checks or require fake members.",
+  "checker_policy": "Upstream default validator still requires4-5; core checker is unchanged. Record exception for mentor review rather than claim default validator PASS."
+}
