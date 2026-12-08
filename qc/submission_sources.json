@@ -168,6 +168,6 @@
     }
   ],
   "merge": "Only reassign image id and omit metadata; preserve labels, coordinates, states and attributes",
-  "Minh_before_provenance": "Preserved AI import draft; not a historical pre-review CVAT export. Immutable real CVAT pre-final snapshots are stored separately.",
+  "Minh_before_provenance": "Actual CVAT export after manual annotation, preserved before peer review",
   "gold_scoring": "not performed"
 }

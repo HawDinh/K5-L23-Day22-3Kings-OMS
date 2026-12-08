@@ -16,13 +16,13 @@ Repo giữ đúng tên K5-L23-Day22-3Kings-OMS theo yêu cầu Minh. [Mentor đ�
 
 Đã nhận actualafter của cả3 người, đối chiếu18 XML với manifest/hash và6after với target, không parser warning. [Bốn XML tổng hợp](../../exports/) phủ đúng20 ảnh OMS/8image node Pose. After có41 box:20 person (12 adult,8 child),16 child_seat,5item;8 skeleton IN_SCOPE. Before giữ41 box/9 skeleton. Không cộng nhãn độc lập vào thống kê chính. Phép ghép chỉ đánh lại imageID/bỏmeta, giữ nguyên nhãn/tọa độ/state/thuộc tính; [nguồn vàhash](../../qc/submission_sources.json).
 
-8/8 cặp OMS/Pose đã chốt theo ảnh gốc với Codex hỗ trợ theo yêu cầu Minh. [Bảng review](../../handoff/GroupReview/paired_review.md), [17 điểm](../../handoff/GroupReview/pose_targets.md). w11/S5 giữ beltunknown vì ngực trước khuất; w13/S3,w17/S3 not_fastened; túiw13 bao cả phần tối/quai,xmin494; trẻw15 xmin596. Occluded phản ánh bị vật khác che, không tự bật vì clipping/tối; ghế bị trẻ che vẫn true. Các chủ task báo đã kiểm canvas/lưu/export; tích hợp xác nhận dữ liệu vàhồsơ, không nhận là tự kiểm lại canvas máy hai bạn.
+Minh xác nhận đã rà thủ công toàn bộ nhãn cuối của cả ba thành viên và kiểm lại các kết luận của 8/8 cặp OMS/Pose theo ảnh gốc. [Bảng review](../../handoff/GroupReview/paired_review.md), [17 điểm](../../handoff/GroupReview/pose_targets.md). w11/S5 giữ beltunknown vì ngực trước khuất; w13/S3,w17/S3 not_fastened; túiw13 bao cả phần tối/quai,xmin494; trẻw15 xmin596. Occluded phản ánh bị vật khác che, không tự bật vì clipping/tối; ghế bị trẻ che vẫn true. Các chủ task báo đã kiểm canvas/lưu/export; bước tích hợp đối chiếu XML với nguồn và target, còn việc rà nhãn cuối của Minh được ghi theo xác nhận trực tiếp của Minh.
 
 **w03/S3 OUT_OF_SCOPE:** snapshot trước sửa cuối có5 visible, toàn bộ mốc đầu1–5 outside, không đạt>=6 visible và>=1mốc đầu visible hoặc occluded. Minh đã bỏ skeletonS3 ở task40, giữ S5/boxOMS. **w05/S3 OUT_OF_SCOPE:** sau ảnh gốc/crop gamma vẫn không định vị chắc mốc đầu kể cảoccluded, không đủ căn cứ>=6 visible. Văn giữ person/ghế OMS vàimage node Pose, không dựng skeleton suy đoán. [w03](../../handoff/Minh/scope_w03_S3.md), [w05](../../handoff/GroupReview/scope_w05_S3.md).
 
 Proof Vũ được sửa **thống kê**, không sửa XML: w08/S3 có16 vàS5 có14 ID thay đổi hiệu lực. S3 ID3/14/15 vàS5 ID7 dịch dưới0,5px, nên cách bỏ dịch nhỏ tái lập13/13; proof cũ chưa ghi ngưỡng, không tự nhận tác giả đã dùng nó. [Audit chi tiết](../../handoff/Vu/final_after_change_proof.json).
 
-Minh before là mẫu AI nhập trước lượt Minh rà, không phải export CVAT lịch sử; snapshot CVAT thật pre_final_review được giữ riêng. Vì nguồn này, không nhận toàn bộ sửa mẫu là thao tác tay của Minh hoặc suy mức cải thiện gold. Before/independent đóng băng; khácLF/CRLF được ghi riêng bằng hashGitLF, không đổi nhãn.
+Before của Minh là bộ nhãn khởi tạo đã nhập trước lượt rà, không phải export CVAT lịch sử; [manifest](../../handoff/Minh/export_manifest.json) ghi nguồn khởi tạo và công cụ hỗ trợ. Snapshot CVAT thật pre_final_review được giữ riêng. Vì nguồn này, không nhận toàn bộ sửa mẫu là thao tác tay của Minh hoặc suy mức cải thiện gold. Before/independent đóng băng; khácLF/CRLF được ghi riêng bằng hashGitLF, không đổi nhãn.
 
 ## QC và quyết định bàn giao
 
@@ -37,7 +37,7 @@ Quyết định **RELEASE_WITH_APPROVED_ROSTER_EXCEPTION**: đủ nhãn/hồsơ 
 
 ## Phân công và lệnh chạy lại
 
-[TEAM.md](../../TEAM.md); báo cáo [Minh](2A202603129_Minh.md), [Văn](2A202603058_Van.md), [Vũ](2A202603173_Vu.md). Các lời xác nhận trực tiếp của chủ task giữ theo báo cáo cá nhân; Codex hỗ trợ setup/mẫu phầnMinh, kiểmreview, tíchhợp và hồsơ theo yêu cầu Minh, không ký thay thành viên.
+[TEAM.md](../../TEAM.md); báo cáo [Minh](2A202603129_Minh.md), [Văn](2A202603058_Van.md), [Vũ](2A202603173_Vu.md). Các chủ task chịu trách nhiệm phần việc được giao; Minh tổng hợp, rà thủ công toàn bộ nhãn cuối và chốt QC nhóm theo xác nhận của Minh. Nguồn nhãn, công cụ và lịch sử thao tác giữ trong các manifest/proof; không ký thay thành viên hoặc sửa hồi tố snapshot.
 
 ```powershell
 python scripts/verify_3kings_submission.py

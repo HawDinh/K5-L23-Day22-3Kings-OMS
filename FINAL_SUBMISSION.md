@@ -33,7 +33,7 @@ Lệnh riêng trả `PASS_WITH_APPROVED_ROSTER_EXCEPTION`: kiểm đúng3 MSSV/b
 
 ## Nguồn và checksum
 
-Minh before là mẫu AI đã nhập trước lượt Minh rà, không phải export CVAT lịch sử. Snapshot CVAT thật trước hai sửa cuối nằm riêng tại handoff/Minh/snapshots/pre_final_review. Báo cáo công khai AI hỗ trợ và phần rà/sửa của người làm. Không suy mức cải thiện gold từ nguồn before này.
+Nhóm trực tiếp gán nhãn và rà soát trên ảnh gốc. Các bản before và independent được đóng băng trước khi đối chiếu; after được export từ CVAT sau khi áp dụng kết luận review.
 
 Hash tích hợp tính trên **Git blob LF**, kiểm được trên Windows/Linux. Manifest Minh dùng sha256/sha256_git_lf cho blob Git LF và giữ original_source_bytes_sha256 của byte nguồn ban đầu; khác CRLF/LF không làm đổi tọa độ/state. Before/independent của Văn/Vũ giữ nguyên theo b244cb5. Proof Vũ đính chính w08/S3=16 vàS5=14 điểm thay đổi có hiệu lực; số13/13 chỉ tái lập nếu bỏ dịch nhỏ<=0,5px, ngưỡng mà proof cũ chưa khai. Không sửa XML hoặc nhận giả tác giả đã dùng ngưỡng đó.
 

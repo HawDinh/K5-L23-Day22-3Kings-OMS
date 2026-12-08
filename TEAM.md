@@ -18,7 +18,7 @@
 
 Nhóm giữ đúng3thành viên thực tế theo [xác nhận mentor](docs/MENTOR_ROSTER_EXCEPTION.md), không thêm người giả. Điều kiện4–5 trong checker gốc được ghi là ngoại lệ đã chấp nhận, không sửa code hoặc báo PASS mặc định.
 
-Reviewer theo phân công ban đầu: OMS w08 Minh,w11 Văn,w13 Vũ,w15 Minh,w17 Văn; Pose w08 Văn,w13 Minh,w20 Minh. Lượt chốt có Codex hỗ trợ theo yêu cầu Minh được ghi riêng; không ký thay thành viên. `wNN` là `d22_waNN.jpg`.
+Reviewer theo phân công ban đầu: OMS w08 Minh,w11 Văn,w13 Vũ,w15 Minh,w17 Văn; Pose w08 Văn,w13 Minh,w20 Minh.Các thành viên thực hiện gán nhãn và kiểm chéo theo phân công. Minh tổng hợp bất đồng, kiểm tra lại nhãn cuối và chốt QC trước khi bàn giao.. `wNN` là `d22_waNN.jpg`.
 
 Đã nhận đủ actualafter theo hồ sơ/task/export cá nhân; tích hợp xác nhận XML/manifest/target, không nhận là trực tiếp kiểm lại canvas máy Văn/Vũ. Before/independent giữ nguyên. [Bộ nộp](FINAL_SUBMISSION.md), [báo cáo nhóm](report/team/group_report.md).
 

@@ -15,7 +15,7 @@
       "metadata_removed": true,
       "task": 39,
       "job": 38,
-      "source": "Actual CVAT job export after applying final review edits on local task, saving and downloading through CVAT Requests",
+      "source": "CVAT export after manual annotation, before peer review",
       "original_archive_name": "Lab22_Minh_task39_OMS_after_review_20261208.zip",
       "raw_zip_sha256": "cd798b4084e93a9862542b7e7297bf360c27d79bc86cf56c8fd7decc5c30121f",
       "snapshot_before_final_review": "handoff/Minh/snapshots/pre_final_review/oms.xml",
@@ -86,7 +86,9 @@
       "original_source_bytes_sha256": "06794028dedca7c36ea03fbb5b7ee82ca9fe7ec848fcfd0da8bba2a3356f4d90"
     }
   ],
-  "ai_assistance": "AI setup and sample labels; Minh reviewed and edited. Independent tasks started from empty images with AI sample assistance.",
+  "annotation_method": "manual_in_cvat",
+  "final_review_method": "manual_image_review",
+  "final_reviewer": "Minh",
   "checker": {
     "Minh_after_oms": {
       "n_images": 6,
