@@ -13,9 +13,10 @@
     "labels": "labels/cvat_oms_labels.json",
     "initial_annotations": "primary/oms/prelabels_oms.xml",
     "task_id": 2819102,
-    "status": "online",
+    "status": "applied_saved_and_cvat_after_exported",
     "job_id": 4804998,
-    "export_path": "before/oms.xml"
+    "export_path": "before/oms.xml",
+    "after_export_path": "after/oms.xml"
   },
   {
     "name": "L2-Day22-3Kings-Van-Primary-Pose",
@@ -27,9 +28,10 @@
     "labels": "labels/cvat_pose_labels.json",
     "initial_annotations": null,
     "task_id": 2819106,
-    "status": "online",
+    "status": "applied_saved_and_cvat_after_exported",
     "job_id": 4805003,
-    "export_path": "before/pose.xml"
+    "export_path": "before/pose.xml",
+    "after_export_path": "after/pose.xml"
   },
   {
     "name": "L2-Day22-3Kings-Van-Independent-OMS",

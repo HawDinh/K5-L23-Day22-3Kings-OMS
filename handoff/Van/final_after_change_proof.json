@@ -1,0 +1,131 @@
+{
+  "source_package": "Lab22_3Kings_TongHop_20261208.zip",
+  "source_package_sha256": "d36968a7f0f3d649d882030a0f7ff2002100f543c62900f8eb7ee449e7f3ff92",
+  "authority": "User requested applying review decisions supplied by Minh; AI-assisted group review, not gold or a signature on behalf of any member.",
+  "workflow": "Imported each review target into its existing primary CVAT task using Replace, checked canvas w13/w15 and w05, saved both jobs, exported CVAT for images 1.1 with Save images off, downloaded via Requests, extracted annotations.xml, removed meta only.",
+  "before_independent_unchanged": true,
+  "frozen_sha256": {
+    "handoff/Van/before/oms.xml": "26ec7ab0aba75162b9bc4151db035fd01db4b7a8485849adaf6af57819e51ebb",
+    "handoff/Van/before/pose.xml": "c2c4ab2032d6f73d4c4dab01c94ec7c7e3d4a70203c6e48bcb462af0934c6648",
+    "handoff/Van/independent/oms.xml": "1319d7a490426ecb59829c61dc643d6c9668194e448e16e19d11014a8f6cd727",
+    "handoff/Van/independent/pose.xml": "c97263af8f6b406a6f75d322976c858b4b8a5fb7508a27ae5eddd6ebad5e738d"
+  },
+  "after": {
+    "oms": {
+      "path": "after/oms.xml",
+      "task_id": 2819102,
+      "job_id": 4804998,
+      "task_url": "https://app.cvat.ai/tasks/2819102",
+      "status": "applied_saved_and_cvat_after_exported",
+      "export_format": "CVAT for images 1.1",
+      "save_images": false,
+      "export_time_utc": "2026-12-08 13:37:44.682296+00:00",
+      "export_time_gmt7": "2026-12-08T20:37:44.682296+07:00",
+      "archive": "cvat_archives/Van_Primary_OMS_after_20261208.zip",
+      "archive_sha256": "f90ca787d94e0b38efc8a01ce21853d72a87b34decdbf216cb2d78d3a2b5f887",
+      "raw_annotations_sha256": "842989e3cb116a1314092e3750508eb20d6c55bb53065f49156a77dca2e968c5",
+      "xml_sha256": "35d67107f2e791b0204055ec8e31e619dc70073a0e7133b583fc904c0164a01e",
+      "images": [
+        "d22_wa04.jpg",
+        "d22_wa05.jpg",
+        "d22_wa06.jpg",
+        "d22_wa13.jpg",
+        "d22_wa15.jpg",
+        "d22_wa16.jpg",
+        "d22_wa18.jpg"
+      ],
+      "n_boxes": 16,
+      "n_skeletons": 0,
+      "metadata_removed": true,
+      "review_target_source": "handoff/GroupReview/review_targets/Van/oms.xml",
+      "review_target_sha256": "5cb85dc630e633c49e7202fe6c3c156a4a8042322901f06075198500755eac7b",
+      "semantic_match_to_review_target": true,
+      "changed_images_from_before": [
+        "d22_wa13.jpg",
+        "d22_wa15.jpg"
+      ]
+    },
+    "pose": {
+      "path": "after/pose.xml",
+      "task_id": 2819106,
+      "job_id": 4805003,
+      "task_url": "https://app.cvat.ai/tasks/2819106",
+      "status": "applied_saved_and_cvat_after_exported",
+      "export_format": "CVAT for images 1.1",
+      "save_images": false,
+      "export_time_utc": "2026-12-08 13:37:26.896938+00:00",
+      "export_time_gmt7": "2026-12-08T20:37:26.896938+07:00",
+      "archive": "cvat_archives/Van_Primary_Pose_after_20261208.zip",
+      "archive_sha256": "f8d7549d0ab5223833bdc806012dfde288840f543cf92b65dc35e4fc9ddf6622",
+      "raw_annotations_sha256": "69dff3afce3ddd53620cc25b37579b16b4f3da7f2882064616fb0d890bd3bb8a",
+      "xml_sha256": "fd8c0591b4ca35ebe5867f26d9ad421fb706aa3e95213d33175581f0fdd783e5",
+      "images": [
+        "d22_wa04.jpg",
+        "d22_wa05.jpg",
+        "d22_wa13.jpg"
+      ],
+      "n_boxes": 0,
+      "n_skeletons": 2,
+      "metadata_removed": true,
+      "review_target_source": "handoff/GroupReview/review_targets/Van/pose.xml",
+      "review_target_sha256": "b96b52af5aff0bb54de4c72de1d66bf6f4375559a235950f66302f067792eafa",
+      "semantic_match_to_review_target": true,
+      "changed_images_from_before": [
+        "d22_wa13.jpg"
+      ]
+    }
+  },
+  "checker": {
+    "n_images": 7,
+    "n_boxes": 16,
+    "n_poses": 2,
+    "n_error": 0,
+    "n_review": 5
+  },
+  "w13_pose_states": {
+    "visible": 11,
+    "occluded": 3,
+    "outside": 3,
+    "scope": "IN_SCOPE"
+  },
+  "w05_scope": {
+    "seat": "S3",
+    "decision": "OUT_OF_SCOPE",
+    "pose_image_retained": true,
+    "skeleton_count": 0,
+    "oms_person_and_child_seat_retained": true,
+    "reason": "No reliably localizable head ID1–5 visible or occluded; no confirmed >=6 visible points. Keep OMS child/belt unknown/can_review=true."
+  },
+  "paired_review_receipts": [
+    {
+      "image": "d22_wa11.jpg",
+      "kind": "oms",
+      "primary_owner": "Minh",
+      "actual_after_source": "work/van_groupreview_20261208/handoff/Minh/after/oms.xml",
+      "actual_after_sha256": "f746388b250dfdbcb3d363da085ed69dd221e4f7f3cecdf8f1897fca00a5590f",
+      "review_target_sha256": "c6dc0167fcba2d14fe3014c5cb50d42df9c5be0612f1b07f8c73f6d3494b47f2",
+      "semantic_match": true,
+      "authority": "Receipt/verification of adjudication in Minh package; not a new human signature."
+    },
+    {
+      "image": "d22_wa17.jpg",
+      "kind": "oms",
+      "primary_owner": "Vu",
+      "actual_after_source": "handoff/Vu/after/oms.xml",
+      "actual_after_sha256": "1afad9ba300d1963573dc07eefdedb5655235ab51a29827e7cf523eddb78bb3a",
+      "review_target_sha256": "ce57bc8e4806ec4ffa3ab6ef0f99ca22d0da29a537c5337ae4be7d07aa700f9f",
+      "semantic_match": true,
+      "authority": "Receipt/verification of adjudication in Minh package; not a new human signature."
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "kind": "pose",
+      "primary_owner": "Vu",
+      "actual_after_source": "handoff/Vu/after/pose.xml",
+      "actual_after_sha256": "bca25bb8d587df4f2bcf3ea85d161d95f113526506c97f9a87f329e3da5a9c43",
+      "review_target_sha256": "7a9e55fa1c5d44cd208a26d51b0c85874a0dec06a24377db21694c4b15eacff6",
+      "semantic_match": true,
+      "authority": "Receipt/verification of adjudication in Minh package; not a new human signature."
+    }
+  ]
+}

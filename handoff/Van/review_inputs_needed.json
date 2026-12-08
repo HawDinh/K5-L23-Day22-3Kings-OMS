@@ -46,5 +46,8 @@
     "independent/oms.xml",
     "independent/pose.xml"
   ],
-  "after_status": "not_created_pending_actual_peer_review"
+  "after_status": "completed_actual_cvat_export",
+  "review_inputs_received_from": "Lab22_3Kings_TongHop_20261208.zip",
+  "peer_review_receipts": "final_after_change_proof.json",
+  "pending_inputs": []
 }
